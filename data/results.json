@@ -1,0 +1,3682 @@
+[
+ {
+  "file": "claim_000.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.911,
+  "evidence": [
+   "procedure",
+   "total",
+   "total charge"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M62992312",
+    "evidence": "Name: Daniel Kim\n\nMember ID: M62992312\n\nDat"
+   },
+   "npi": {
+    "value": "1392655486",
+    "evidence": "2026\n\nRendering Provider NPI: 1392655486\n\nDia"
+   },
+   "date": {
+    "value": "11/02/2026",
+    "evidence": ": M62992312\n\nDate of Service: 11/02/2026\n\nRen"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "amount": {
+    "value": "$555.64",
+    "evidence": "eutic exercise\n\nTotal Charge: $555.64\n\nSig"
+   },
+   "patient_name": {
+    "value": "Daniel Kim",
+    "evidence": "Patient Name: Daniel Kim"
+   }
+  },
+  "ocr_conf": 95.4,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_001.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.9,
+  "evidence": [
+   "claim",
+   "insurance",
+   "rendering provider"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M21535642",
+    "evidence": "ame: Ahmed Nguyen\n\nMember ID: M21535642\n\nDat"
+   },
+   "npi": {
+    "value": "1591682483",
+    "evidence": "2026\n\nRendering Provider NPI: 1591682483\n\nDia"
+   },
+   "date": {
+    "value": "07/14/2026",
+    "evidence": ": M21535642\n\nDate of Service: 07/14/2026\n\nRen"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "amount": {
+    "value": "$3557.07",
+    "evidence": "etabolic panel\n\nTotal Charge: $3557.07\n\nSig"
+   },
+   "patient_name": {
+    "value": "Ahmed Nguyen",
+    "evidence": "Patient Name: Ahmed Nguyen"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_002.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.906,
+  "evidence": [
+   "total charge",
+   "claim form",
+   "charge"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M94641177",
+    "evidence": "Name: Linda Singh\n\nMember ID: M94641177\n\nDat"
+   },
+   "npi": {
+    "value": "1425932421",
+    "evidence": "2026\n\nRendering Provider NPI: 1425932421\n\nDia"
+   },
+   "date": {
+    "value": "11/19/2026",
+    "evidence": ": M94641177\n\nDate of Service: 11/19/2026\n\nRen"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "amount": {
+    "value": "$486.28",
+    "evidence": "peutic exercise\nTotal Charge: $486.28\n\nSig"
+   },
+   "patient_name": {
+    "value": "Linda Singh",
+    "evidence": "Patient Name: Linda Singh"
+   }
+  },
+  "ocr_conf": 93.8,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_003.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.89,
+  "evidence": [
+   "health insurance",
+   "charge signature",
+   "charge"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M48870700",
+    "evidence": "t Name: Maria Kim\n\nMember ID: M48870700\n\nDat"
+   },
+   "npi": {
+    "value": "1331229838",
+    "evidence": "2026\n\nRendering Provider NPI: 1331229838\n\nDia"
+   },
+   "date": {
+    "value": "07/05/2026",
+    "evidence": ": M48870700\n\nDate of Service: 07/05/2026\n\nRen"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "amount": {
+    "value": "$4669.87",
+    "evidence": "3 Office visit\n\nTotal Charge: $4669.87\n\nSig"
+   },
+   "patient_name": {
+    "value": "Maria Kim",
+    "evidence": "Patient Name: Maria Kim"
+   }
+  },
+  "ocr_conf": 94.5,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_004.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.886,
+  "evidence": [
+   "code",
+   "charge",
+   "charge signature"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M88061052",
+    "evidence": "Name: Susan Lopez\n\nMember ID: M88061052\n\nDat"
+   },
+   "npi": {
+    "value": "1588136138",
+    "evidence": "2026\n\nRendering Provider NPI: 1588136138\n\nDia"
+   },
+   "date": {
+    "value": "10/21/2026",
+    "evidence": ": M88061052\n\nDate of Service: 10/21/2026\n\nRen"
+   },
+   "amount": {
+    "value": "$594.72",
+    "evidence": "I lumbar spine\n\nTotal Charge: $594.72\n\nSig"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Susan Lopez",
+    "evidence": "Patient Name: Susan Lopez"
+   }
+  },
+  "ocr_conf": 95.2,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_005.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.864,
+  "evidence": [
+   "claim",
+   "supplier file",
+   "code"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M76627625",
+    "evidence": "ame: Maria Garcia\n\nMember ID: M76627625\n\nDat"
+   },
+   "npi": {
+    "value": "1628742260",
+    "evidence": "2026\n\nRendering Provider NPI: 1628742260\n\nDia"
+   },
+   "date": {
+    "value": "11/18/2026",
+    "evidence": ": M76627625\n\nDate of Service: 11/18/2026\n\nRen"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "amount": {
+    "value": "$3792.46",
+    "evidence": "I lumbar spine\n\nTotal Charge: $3792.46\n\nSig"
+   },
+   "patient_name": {
+    "value": "Maria Garcia",
+    "evidence": "Patient Name: Maria Garcia"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_006.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.896,
+  "evidence": [
+   "charge signature",
+   "charge",
+   "claim"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M34127884",
+    "evidence": "Name: Rosa Singh\n\nMember ID: M34127884\n\nDat"
+   },
+   "npi": {
+    "value": "1322390037",
+    "evidence": "2026\n\nRendering Provider NPI: 1322390037\n\nDia"
+   },
+   "date": {
+    "value": "12/25/2026",
+    "evidence": ": M34127884\n\nDate of Service: 12/25/2026\n\nRen"
+   },
+   "amount": {
+    "value": "$4382.63",
+    "evidence": "3 Office visit\n\nTotal Charge: $4382.63\n\nSig"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Rosa Singh",
+    "evidence": "Patient Name: Rosa Singh"
+   }
+  },
+  "ocr_conf": 95.1,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_007.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.907,
+  "evidence": [
+   "date service",
+   "insurance",
+   "procedure cpt"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M48646352",
+    "evidence": "Name: Daniel Shah\n\nMember ID: M48646352\n\nDat"
+   },
+   "npi": {
+    "value": "1177126709",
+    "evidence": "2026\n\nRendering Provider NPI: 1177126709\n\nDia"
+   },
+   "date": {
+    "value": "10/03/2026",
+    "evidence": ": M48646352\n\nDate of Service: 10/03/2026\n\nRen"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "amount": {
+    "value": "$2882.19",
+    "evidence": "eutic exercise\n\nTotal Charge: $2882.19\n\nSig"
+   },
+   "patient_name": {
+    "value": "Daniel Shah",
+    "evidence": "Patient Name: Daniel Shah"
+   }
+  },
+  "ocr_conf": 94.7,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_008.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.901,
+  "evidence": [
+   "charge",
+   "signature",
+   "total"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M15262308",
+    "evidence": "Name: Elena Reyes\n\nMember 1D: M15262308\n\nDat"
+   },
+   "npi": {
+    "value": "1365203600",
+    "evidence": "2026\n\nRendering Provider NPI: 1365203600\n\nDia"
+   },
+   "date": {
+    "value": "11/03/2026",
+    "evidence": ": M15262308\n\nDate of Service: 11/03/2026\n\nRen"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "amount": {
+    "value": "$2948.76",
+    "evidence": "eutic exercise\n\nTotal Charge: $2948.76\n\nSig"
+   },
+   "patient_name": {
+    "value": "Elena Reyes",
+    "evidence": "Patient Name: Elena Reyes"
+   }
+  },
+  "ocr_conf": 94.7,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_009.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.89,
+  "evidence": [
+   "charge",
+   "charge signature",
+   "signature physician"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M19229206",
+    "evidence": "Name: Elena Shah\n\nMember ID: M19229206\n\nDat"
+   },
+   "npi": {
+    "value": "1785076355",
+    "evidence": "2026\n\nRendering Provider NPI: 1785076355\n\nDia"
+   },
+   "date": {
+    "value": "02/09/2026",
+    "evidence": ": M19229206\n\nDate of Service: 02/09/2026\n\nRen"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "amount": {
+    "value": "$2616.82",
+    "evidence": "3 Office visit\n\nTotal Charge: $2616.82\n\nSig"
+   },
+   "patient_name": {
+    "value": "Elena Shah",
+    "evidence": "Patient Name: Elena Shah"
+   }
+  },
+  "ocr_conf": 94.9,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_010.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.903,
+  "evidence": [
+   "total charge",
+   "insurance claim",
+   "insurance"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M61780050",
+    "evidence": "t Name: Omar Davis\nMember 1D: M61780050\nDate"
+   },
+   "npi": {
+    "value": "1180440569",
+    "evidence": "/2026\nRendering Provider NPI: 1180440569\nDiag"
+   },
+   "date": {
+    "value": "11/12/2026",
+    "evidence": "D: M61780050\nDate of Service: 11/12/2026\nRend"
+   },
+   "amount": {
+    "value": "$1039.63",
+    "evidence": "CPT): 93000 ECG\nTotal Charge: $1039.63\n\nSig"
+   },
+   "patient_name": {
+    "value": "Omar Davis",
+    "evidence": "Patient Name: Omar Davis"
+   }
+  },
+  "ocr_conf": 91.8,
+  "needs_review": true,
+  "issues": [
+   "icd10 not extracted"
+  ]
+ },
+ {
+  "file": "claim_011.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.913,
+  "evidence": [
+   "charge",
+   "insurance",
+   "code icd"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M48578460",
+    "evidence": "ame: Maria Garcia\n\nMember ID: M48578460\n\nDat"
+   },
+   "npi": {
+    "value": "1984423924",
+    "evidence": "2026\n\nRendering Provider NPI: 1984423924\n\nDia"
+   },
+   "date": {
+    "value": "03/24/2026",
+    "evidence": ": M48578460\n\nDate of Service: 03/24/2026\n\nRen"
+   },
+   "amount": {
+    "value": "$4147.10",
+    "evidence": "PT): 93000 ECG\n\nTotal Charge: $4147.10\n\nSig"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Maria Garcia",
+    "evidence": "Patient Name: Maria Garcia"
+   }
+  },
+  "ocr_conf": 95.5,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_012.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.908,
+  "evidence": [
+   "total charge",
+   "signature physician",
+   "code"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M63907779",
+    "evidence": "Name: Susan Shah\n\nMember ID: M63907779\n\nDat"
+   },
+   "npi": {
+    "value": "1298952339",
+    "evidence": "2026\n\nRendering Provider NPI: 1298952339\n\nDia"
+   },
+   "date": {
+    "value": "09/09/2026",
+    "evidence": ": M63907779\n\nDate of Service: 09/09/2026\n\nRen"
+   },
+   "amount": {
+    "value": "$3482.45",
+    "evidence": "CPT): 93000 ECG\nTotal Charge: $3482.45\n\nSig"
+   },
+   "patient_name": {
+    "value": "Susan Shah",
+    "evidence": "Patient Name: Susan Shah"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": true,
+  "issues": [
+   "icd10 not extracted"
+  ]
+ },
+ {
+  "file": "claim_013.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.888,
+  "evidence": [
+   "signature",
+   "insurance claim",
+   "rendering provider"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M30256261",
+    "evidence": "ame: Victor Singh\n\nMember ID: M30256261\n\nDat"
+   },
+   "npi": {
+    "value": "1012952615",
+    "evidence": "2026\n\nRendering Provider NPI: 1012952615\n\nDia"
+   },
+   "date": {
+    "value": "02/06/2026",
+    "evidence": ": M30256261\n\nDate of Service: 02/06/2026\n\nRen"
+   },
+   "amount": {
+    "value": "$4052.75",
+    "evidence": "etabolic panel\n\nTotal Charge: $4052.75\n\nSig"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Victor Singh",
+    "evidence": "Patient Name: Victor Singh"
+   }
+  },
+  "ocr_conf": 95.3,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_014.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.888,
+  "evidence": [
+   "insurance claim",
+   "physician supplier",
+   "total charge"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M47840101",
+    "evidence": "ame: Susan Miller\n\nMember ID: M47840101\n\nDat"
+   },
+   "npi": {
+    "value": "1654781117",
+    "evidence": "2026\n\nRendering Provider NPI: 1654781117\n\nDia"
+   },
+   "date": {
+    "value": "01/05/2026",
+    "evidence": ": M47840101\n\nDate of Service: 01/05/2026\n\nRen"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "amount": {
+    "value": "$4719.40",
+    "evidence": "peutic exercise\nTotal Charge: $4719.40\n\nSig"
+   },
+   "patient_name": {
+    "value": "Susan Miller",
+    "evidence": "Patient Name: Susan Miller"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_015.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.891,
+  "evidence": [
+   "total",
+   "diagnosis code",
+   "claim form"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M71289682",
+    "evidence": "Name: David Nguyen\nMember ID: M71289682\nDate"
+   },
+   "npi": {
+    "value": "1428400257",
+    "evidence": "/2026\nRendering Provider NPI: 1428400257\nDiag"
+   },
+   "date": {
+    "value": "11/26/2026",
+    "evidence": "D: M71289682\nDate of Service: 11/26/2026\nRend"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "amount": {
+    "value": "$3308.13",
+    "evidence": "CPT): 93000 ECG\nTotal Charge: $3308.13\n\nSig"
+   },
+   "patient_name": {
+    "value": "David Nguyen",
+    "evidence": "Patient Name: David Nguyen"
+   }
+  },
+  "ocr_conf": 95.4,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_016.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.915,
+  "evidence": [
+   "signature",
+   "date service",
+   "diagnosis code"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M18354761",
+    "evidence": "Name: Elena Wilson\nMember ID: M18354761\nDate"
+   },
+   "npi": {
+    "value": "1118034622",
+    "evidence": "/2026\nRendering Provider NPI: 1118034622\nDiag"
+   },
+   "date": {
+    "value": "04/03/2026",
+    "evidence": "D: M18354761\nDate of Service: 04/03/2026\nRend"
+   },
+   "amount": {
+    "value": "$2865.76",
+    "evidence": "CPT): 93000 ECG\nTotal Charge: $2865.76\n\nSig"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Elena Wilson",
+    "evidence": "Patient Name: Elena Wilson"
+   }
+  },
+  "ocr_conf": 94.5,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_017.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.893,
+  "evidence": [
+   "charge",
+   "charge signature",
+   "code"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M10031310",
+    "evidence": "Name: Maria Lopez\n\nMember 1D: M10031310\n\nDat"
+   },
+   "npi": {
+    "value": "1658995368",
+    "evidence": "2026\n\nRendering Provider NPI: 1658995368\n\nDia"
+   },
+   "date": {
+    "value": "10/05/2026",
+    "evidence": ": M10031310\n\nDate of Service: 10/05/2026\n\nRen"
+   },
+   "amount": {
+    "value": "$288.09",
+    "evidence": "3 Office visit\n\nTotal Charge: $288.09\n\nSig"
+   },
+   "patient_name": {
+    "value": "Maria Lopez",
+    "evidence": "Patient Name: Maria Lopez"
+   }
+  },
+  "ocr_conf": 94.1,
+  "needs_review": true,
+  "issues": [
+   "icd10 not extracted"
+  ]
+ },
+ {
+  "file": "claim_018.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.91,
+  "evidence": [
+   "charge",
+   "charge signature",
+   "service rendering"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M29938108",
+    "evidence": "ame: Ahmed Wilson\n\nMember ID: M29938108\n\nDat"
+   },
+   "npi": {
+    "value": "1509116260",
+    "evidence": "2026\n\nRendering Provider NPI: 1509116260\n\nDia"
+   },
+   "date": {
+    "value": "11/09/2026",
+    "evidence": ": M29938108\n\nDate of Service: 11/09/2026\n\nRen"
+   },
+   "icd10": {
+    "value": "J45.909",
+    "evidence": "ICD-10): J45.909"
+   },
+   "amount": {
+    "value": "$1086.14",
+    "evidence": "peutic exercise\nTotal Charge: $1086.14\n\nSig"
+   },
+   "patient_name": {
+    "value": "Ahmed Wilson",
+    "evidence": "Patient Name: Ahmed Wilson"
+   }
+  },
+  "ocr_conf": 95.1,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "claim_019.pdf",
+  "label": "claim",
+  "predicted": "claim",
+  "confidence": 0.91,
+  "evidence": [
+   "total charge",
+   "total",
+   "procedure"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M74477539",
+    "evidence": "Name: Elena Shah\n\nMember ID: M74477539\n\nDat"
+   },
+   "npi": {
+    "value": "1804956245",
+    "evidence": "2026\n\nRendering Provider NPI; 1804956245\n\nDia"
+   },
+   "date": {
+    "value": "08/10/2026",
+    "evidence": ": M74477539\n\nDate of Service: 08/10/2026\n\nRen"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "amount": {
+    "value": "$2886.94",
+    "evidence": "etabolic panel\n\nTotal Charge: $2886.94\n\nSig"
+   },
+   "patient_name": {
+    "value": "Elena Shah",
+    "evidence": "Patient Name: Elena Shah"
+   }
+  },
+  "ocr_conf": 94.5,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_000.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.921,
+  "evidence": [
+   "discharge",
+   "attending physician",
+   "stabilized"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M21408960",
+    "evidence": "Linda Shah\n\nMRN / Member ID: M21408960\n\nDis"
+   },
+   "npi": {
+    "value": "1249727470",
+    "evidence": "026\n\nAttending Physician NPI: 1249727470\n\nPri"
+   },
+   "date": {
+    "value": "09/25/2026",
+    "evidence": "D: M21408960\n\nDischarge Date: 09/25/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "patient_name": {
+    "value": "Linda Shah",
+    "evidence": "Patient: Linda Shah"
+   }
+  },
+  "ocr_conf": 93.4,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_001.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.926,
+  "evidence": [
+   "discharge",
+   "care",
+   "admitted"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M27175419",
+    "evidence": "Maria Davis\n\nMRN / Member ID: M27175419\n\nDis"
+   },
+   "npi": {
+    "value": "1106778028",
+    "evidence": "026\n\nAttending Physician NPI: 1106778028\n\nPri"
+   },
+   "date": {
+    "value": "11/09/2026",
+    "evidence": "D: M27175419\n\nDischarge Date: 11/09/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "rincipal Diagnosis (ICD-1 0): N18.3 Chro"
+   },
+   "patient_name": {
+    "value": "Maria Davis",
+    "evidence": "Patient: Maria Davis"
+   }
+  },
+  "ocr_conf": 94.1,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_002.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.93,
+  "evidence": [
+   "discharge",
+   "admitted treated",
+   "care days"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M80388699",
+    "evidence": "obert Davis\n\nMRN / Member ID; M80388699\n\nDis"
+   },
+   "npi": {
+    "value": "1848779167",
+    "evidence": "026\n\nAttending Physician NPI: 1848779167\n\nPri"
+   },
+   "date": {
+    "value": "10/07/2026",
+    "evidence": "D; M80388699\n\nDischarge Date: 10/07/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Robert Davis",
+    "evidence": "Patient: Robert Davis"
+   }
+  },
+  "ocr_conf": 94.5,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_003.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.923,
+  "evidence": [
+   "discharge",
+   "discharge medications",
+   "discharge date"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M82138850",
+    "evidence": "ames Carter\n\nMRN / Member ID: M82138850\n\nDis"
+   },
+   "npi": {
+    "value": "1510354022",
+    "evidence": "026\n\nAttending Physician NPI: 1510354022\n\nPri"
+   },
+   "date": {
+    "value": "05/15/2026",
+    "evidence": "D: M82138850\n\nDischarge Date: 05/15/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "J45.909",
+    "evidence": "ICD-10): J45.909"
+   },
+   "patient_name": {
+    "value": "James Carter",
+    "evidence": "Patient: James Carter"
+   }
+  },
+  "ocr_conf": 94.8,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_004.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.915,
+  "evidence": [
+   "discharge",
+   "follow primary",
+   "primary"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M13930009",
+    "evidence": "Priya Singh\n\nMRN / Member ID: M13930009\n\nDis"
+   },
+   "npi": {
+    "value": "1023394024",
+    "evidence": "026\n\nAttending Physician NPI: 1023394024\n\nPri"
+   },
+   "date": {
+    "value": "07/23/2026",
+    "evidence": "D: M13930009\n\nDischarge Date: 07/23/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Priya Singh",
+    "evidence": "Patient: Priya Singh"
+   }
+  },
+  "ocr_conf": 94.5,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_005.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.936,
+  "evidence": [
+   "discharge",
+   "principal",
+   "treated"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M96861466",
+    "evidence": "Anmed Moore\n\nMRN / Member ID: M96861466\n\nDis"
+   },
+   "npi": {
+    "value": "1993383874",
+    "evidence": "026\n\nAttending Physician NPI: 1993383874\n\nPri"
+   },
+   "date": {
+    "value": "07/03/2026",
+    "evidence": "D: M96861466\n\nDischarge Date: 07/03/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "J45.909",
+    "evidence": "ICD-10): J45.909"
+   },
+   "patient_name": {
+    "value": "Anmed Moore",
+    "evidence": "Patient: Anmed Moore"
+   }
+  },
+  "ocr_conf": 93.7,
+  "needs_review": true,
+  "issues": [
+   "name does not match eligibility file"
+  ]
+ },
+ {
+  "file": "discharge_summary_006.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.925,
+  "evidence": [
+   "discharge",
+   "mrn member",
+   "patient admitted"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M76161750",
+    "evidence": "Grace Singh\n\nMRN / Member ID: M76161750\n\nDis"
+   },
+   "npi": {
+    "value": "1732900394",
+    "evidence": "026\n\nAttending Physician NPI: 1732900394\n\nPri"
+   },
+   "date": {
+    "value": "01/23/2026",
+    "evidence": "D: M76161750\n\nDischarge Date: 01/23/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "J45.909",
+    "evidence": "ICD-10): J45.909"
+   },
+   "patient_name": {
+    "value": "Grace Singh",
+    "evidence": "Patient: Grace Singh"
+   }
+  },
+  "ocr_conf": 94.9,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_007.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.931,
+  "evidence": [
+   "discharge",
+   "discharge summary",
+   "discharge medications"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M10906434",
+    "evidence": "ctor Garcia\n\nMRN / Member ID: M10906434\n\nDis"
+   },
+   "npi": {
+    "value": "1532249109",
+    "evidence": "026\n\nAttending Physician NPI: 1532249109\n\nPri"
+   },
+   "date": {
+    "value": "05/24/2026",
+    "evidence": "D: M10906434\n\nDischarge Date: 05/24/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "patient_name": {
+    "value": "Victor Garcia",
+    "evidence": "Patient: Victor Garcia"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_008.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.93,
+  "evidence": [
+   "discharge",
+   "days",
+   "reviewed patient"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M36029282",
+    "evidence": "Anmed Davis\n\nMRN / Member ID: M36029282\n\nDis"
+   },
+   "npi": {
+    "value": "1117046515",
+    "evidence": "026\n\nAttending Physician NPI: 1117046515\n\nPri"
+   },
+   "date": {
+    "value": "04/15/2026",
+    "evidence": "D: M36029282\n\nDischarge Date: 04/15/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Anmed Davis",
+    "evidence": "Patient: Anmed Davis"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": true,
+  "issues": [
+   "name does not match eligibility file"
+  ]
+ },
+ {
+  "file": "discharge_summary_009.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.917,
+  "evidence": [
+   "discharge",
+   "principal",
+   "principal diagnosis"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M39974058",
+    "evidence": "Elena Brown\n\nMRN / Member ID: M39974058\n\nDis"
+   },
+   "npi": {
+    "value": "1157177606",
+    "evidence": "026\n\nAttending Physician NPI: 1157177606\n\nPri"
+   },
+   "date": {
+    "value": "08/14/2026",
+    "evidence": "D: M39974058\n\nDischarge Date: 08/14/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Elena Brown",
+    "evidence": "Patient: Elena Brown"
+   }
+  },
+  "ocr_conf": 94.9,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_010.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.928,
+  "evidence": [
+   "discharge",
+   "care",
+   "admitted"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M38581541",
+    "evidence": "ctor Nguyen\n\nMRN / Member ID: M38581541\n\nDis"
+   },
+   "npi": {
+    "value": "1762204860",
+    "evidence": "026\n\nAttending Physician NPI: 1762204860\n\nPri"
+   },
+   "date": {
+    "value": "01/20/2026",
+    "evidence": "D: M38581541\n\nDischarge Date: 01/20/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Victor Nguyen",
+    "evidence": "Patient: Victor Nguyen"
+   }
+  },
+  "ocr_conf": 94.3,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_011.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.932,
+  "evidence": [
+   "discharge",
+   "hospital course",
+   "mrn"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M62790744",
+    "evidence": "Maria Brown\n\nMRN / Member ID: M62790744\n\nDis"
+   },
+   "npi": {
+    "value": "1177847876",
+    "evidence": "026\n\nAttending Physician NPI: 1177847876\n\nPri"
+   },
+   "date": {
+    "value": "08/23/2026",
+    "evidence": "D: M62790744\n\nDischarge Date: 08/23/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "J45.909",
+    "evidence": "ICD-10): J45.909"
+   },
+   "patient_name": {
+    "value": "Maria Brown",
+    "evidence": "Patient: Maria Brown"
+   }
+  },
+  "ocr_conf": 95.1,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_012.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.927,
+  "evidence": [
+   "discharge",
+   "discharge medications",
+   "discharge date"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M34899024",
+    "evidence": "niel Garcia\n\nMRN / Member ID: M34899024\n\nDis"
+   },
+   "npi": {
+    "value": "1334821846",
+    "evidence": "026\n\nAttending Physician NPI: 1334821846\n\nPri"
+   },
+   "date": {
+    "value": "11/17/2026",
+    "evidence": "D: M34899024\n\nDischarge Date: 11/17/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Daniel Garcia",
+    "evidence": "Patient: Daniel Garcia"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_013.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.921,
+  "evidence": [
+   "discharge",
+   "hospital",
+   "stabilized"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M54519683",
+    "evidence": "Victor Chen\n\nMRN / Member ID: M54519683\n\nDis"
+   },
+   "npi": {
+    "value": "1300439865",
+    "evidence": "026\n\nAttending Physician NPI: 1300439865\n\nPri"
+   },
+   "date": {
+    "value": "08/06/2026",
+    "evidence": "D: M54519683\n\nDischarge Date: 08/06/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "patient_name": {
+    "value": "Victor Chen",
+    "evidence": "Patient: Victor Chen"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_014.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.931,
+  "evidence": [
+   "discharge",
+   "treated",
+   "treated stabilized"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M66396028",
+    "evidence": "Robert Chen\n\nMRN / Member ID: M66396028\n\nDis"
+   },
+   "npi": {
+    "value": "1825419790",
+    "evidence": "026\n\nAttending Physician NPI: 1825419790\n\nPri"
+   },
+   "date": {
+    "value": "02/18/2026",
+    "evidence": "D: M66396028\n\nDischarge Date: 02/18/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Robert Chen",
+    "evidence": "Patient: Robert Chen"
+   }
+  },
+  "ocr_conf": 94.6,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_015.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.927,
+  "evidence": [
+   "discharge",
+   "days",
+   "id discharge"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M21778983",
+    "evidence": "Rosa Reyes\n\nMRN / Member ID: M21778983\n\nDis"
+   },
+   "npi": {
+    "value": "1581462375",
+    "evidence": "026\n\nAttending Physician NPI: 1581462375\n\nPri"
+   },
+   "date": {
+    "value": "01/23/2026",
+    "evidence": "D: M21778983\n\nDischarge Date: 01/23/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Rosa Reyes",
+    "evidence": "Patient: Rosa Reyes"
+   }
+  },
+  "ocr_conf": 95.1,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_016.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.93,
+  "evidence": [
+   "discharge",
+   "treated",
+   "treated stabilized"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M53393824",
+    "evidence": "Omar Garcia\n\nMRN / Member ID: M53393824\n\nDis"
+   },
+   "npi": {
+    "value": "1266301978",
+    "evidence": "026\n\nAttending Physician NPI: 1266301978\n\nPri"
+   },
+   "date": {
+    "value": "06/24/2026",
+    "evidence": "D: M53393824\n\nDischarge Date: 06/24/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Omar Garcia",
+    "evidence": "Patient: Omar Garcia"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_017.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.923,
+  "evidence": [
+   "discharge",
+   "course",
+   "medications"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M60407838",
+    "evidence": "ctor Nguyen\n\nMRN / Member ID: M60407838\n\nDis"
+   },
+   "npi": {
+    "value": "1209316788",
+    "evidence": "026\n\nAttending Physician NPI: 1209316788\n\nPri"
+   },
+   "date": {
+    "value": "01/15/2026",
+    "evidence": "D: M60407838\n\nDischarge Date: 01/15/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "patient_name": {
+    "value": "Victor Nguyen",
+    "evidence": "Patient: Victor Nguyen"
+   }
+  },
+  "ocr_conf": 94.9,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_018.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.924,
+  "evidence": [
+   "discharge",
+   "days",
+   "primary"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M58717584",
+    "evidence": "obert Ortiz\n\nMRN / Member ID: M58717584\n\nDis"
+   },
+   "npi": {
+    "value": "1801481577",
+    "evidence": "026\n\nAttending Physician NPI: 1801481577\n\nPri"
+   },
+   "date": {
+    "value": "05/11/2026",
+    "evidence": "D: M58717584\n\nDischarge Date: 05/11/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "patient_name": {
+    "value": "Robert Ortiz",
+    "evidence": "Patient: Robert Ortiz"
+   }
+  },
+  "ocr_conf": 94.9,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "discharge_summary_019.pdf",
+  "label": "discharge_summary",
+  "predicted": "discharge_summary",
+  "confidence": 0.923,
+  "evidence": [
+   "discharge",
+   "npi principal",
+   "primary"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M49917141",
+    "evidence": "niel Miller\n\nMRN / Member ID: M49917141\n\nDis"
+   },
+   "npi": {
+    "value": "1886930428",
+    "evidence": "026\n\nAttending Physician NPI: 1886930428\n\nPri"
+   },
+   "date": {
+    "value": "01/24/2026",
+    "evidence": "D: M49917141\n\nDischarge Date: 01/24/2026\n\nAtt"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "patient_name": {
+    "value": "Daniel Miller",
+    "evidence": "Patient: Daniel Miller"
+   }
+  },
+  "ocr_conf": 94.9,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_000.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.928,
+  "evidence": [
+   "mg",
+   "mg dl",
+   "dl"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M55362865",
+    "evidence": "nt: Grace Carter\n\nPatient ID: M55362865\n\nCol"
+   },
+   "npi": {
+    "value": "1355943145",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1355943145\n\nCli"
+   },
+   "date": {
+    "value": "09/15/2026",
+    "evidence": ": M55362865\n\nCollection Date: 09/15/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Grace Carter",
+    "evidence": "Patient: Grace Carter"
+   }
+  },
+  "ocr_conf": 91.8,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_001.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.927,
+  "evidence": [
+   "dl reference",
+   "dl",
+   "reference"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M40675978",
+    "evidence": "nt: Robert Lopez\n\nPatient ID: M40675978\n\nCol"
+   },
+   "npi": {
+    "value": "1972701309",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1972701309\n\nCli"
+   },
+   "date": {
+    "value": "02/03/2026",
+    "evidence": ": M40675978\n\nCollection Date: 02/03/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "J45.909",
+    "evidence": "ICD-10): J45.909"
+   },
+   "patient_name": {
+    "value": "Robert Lopez",
+    "evidence": "Patient: Robert Lopez"
+   }
+  },
+  "ocr_conf": 92.2,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_002.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.915,
+  "evidence": [
+   "dl",
+   "dl reference",
+   "mg"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M64485395",
+    "evidence": "ent: Nina Miller\n\nPatient ID: M64485395\n\nCol"
+   },
+   "npi": {
+    "value": "1752067507",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1752067507\n\nCli"
+   },
+   "date": {
+    "value": "03/18/2026",
+    "evidence": ": M64485395\n\nCollection Date: 03/18/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "patient_name": {
+    "value": "Nina Miller",
+    "evidence": "Patient: Nina Miller"
+   }
+  },
+  "ocr_conf": 93.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_003.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.923,
+  "evidence": [
+   "dl",
+   "mg",
+   "mg dl"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M19719255",
+    "evidence": "ent: Susan Reyes\n\nPatient 1D: M19719255\n\nCol"
+   },
+   "npi": {
+    "value": "1089917850",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1089917850\n\nCli"
+   },
+   "date": {
+    "value": "05/01/2026",
+    "evidence": ": M19719255\n\nCollection Date: 05/01/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "F41.4",
+    "evidence": "ICD-10): F41.4"
+   },
+   "patient_name": {
+    "value": "Susan Reyes",
+    "evidence": "Patient: Susan Reyes"
+   }
+  },
+  "ocr_conf": 89.8,
+  "needs_review": true,
+  "issues": [
+   "icd10 not in reference code set"
+  ]
+ },
+ {
+  "file": "lab_report_004.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.932,
+  "evidence": [
+   "dl reference",
+   "mg",
+   "mg dl"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M11549722",
+    "evidence": "ient: Linda Shah\n\nPatient ID: M11549722\n\nCol"
+   },
+   "npi": {
+    "value": "1138754074",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1138754074\n\nCli"
+   },
+   "date": {
+    "value": "06/18/2026",
+    "evidence": ": M11549722\n\nCollection Date: 06/18/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Linda Shah",
+    "evidence": "Patient: Linda Shah"
+   }
+  },
+  "ocr_conf": 92.5,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_005.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.929,
+  "evidence": [
+   "mg",
+   "mg dl",
+   "dl"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M45150991",
+    "evidence": "ent: Linda Brown\n\nPatient ID: M45150991\n\nCol"
+   },
+   "npi": {
+    "value": "1570249079",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1570249079\n\nCli"
+   },
+   "date": {
+    "value": "01/06/2026",
+    "evidence": ": M45150991\n\nCollection Date: 01/06/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Linda Brown",
+    "evidence": "Patient: Linda Brown"
+   }
+  },
+  "ocr_conf": 92.7,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_006.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.923,
+  "evidence": [
+   "dl",
+   "dl reference",
+   "reference"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M56573688",
+    "evidence": "nt: Susan Miller\n\nPatient ID: M56573688\n\nCol"
+   },
+   "npi": {
+    "value": "1787139069",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1787139069\n\nCli"
+   },
+   "date": {
+    "value": "01/09/2026",
+    "evidence": ": M56573688\n\nCollection Date: 01/09/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "patient_name": {
+    "value": "Susan Miller",
+    "evidence": "Patient: Susan Miller"
+   }
+  },
+  "ocr_conf": 92.4,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_007.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.936,
+  "evidence": [
+   "reference",
+   "mg",
+   "dl reference"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M70002780",
+    "evidence": "ent: Elena Singh\n\nPatient ID: M70002780\n\nCol"
+   },
+   "npi": {
+    "value": "1586162372",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1586162372\n\nCli"
+   },
+   "date": {
+    "value": "02/22/2026",
+    "evidence": ": M70002780\n\nCollection Date: 02/22/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Elena Singh",
+    "evidence": "Patient: Elena Singh"
+   }
+  },
+  "ocr_conf": 92.5,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_008.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.937,
+  "evidence": [
+   "dl",
+   "mg",
+   "dl reference"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M55997036",
+    "evidence": "ent: Ahmed Singh\n\nPatient ID: M55997036\n\nCol"
+   },
+   "npi": {
+    "value": "1373181306",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1373181306\n\nCli"
+   },
+   "date": {
+    "value": "04/27/2026",
+    "evidence": ": M55997036\n\nCollection Date: 04/27/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Ahmed Singh",
+    "evidence": "Patient: Ahmed Singh"
+   }
+  },
+  "ocr_conf": 91.3,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_009.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.936,
+  "evidence": [
+   "mg",
+   "mg dl",
+   "reference"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M31910577",
+    "evidence": "ent: Kevin Reyes\n\nPatient ID: M31910577\n\nCol"
+   },
+   "npi": {
+    "value": "1719990380",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1719990380\n\nCli"
+   },
+   "date": {
+    "value": "01/03/2026",
+    "evidence": ": M31910577\n\nCollection Date: 01/03/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Kevin Reyes",
+    "evidence": "Patient: Kevin Reyes"
+   }
+  },
+  "ocr_conf": 93.2,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_010.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.923,
+  "evidence": [
+   "mg dl",
+   "dl",
+   "reference"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M34877528",
+    "evidence": "ient: Maria Shah\n\nPatient 1D: M34877528\n\nCol"
+   },
+   "npi": {
+    "value": "1390993793",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1390993793\n\nCli"
+   },
+   "date": {
+    "value": "03/09/2026",
+    "evidence": ": M34877528\n\nCollection Date: 03/09/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Maria Shah",
+    "evidence": "Patient: Maria Shah"
+   }
+  },
+  "ocr_conf": 90.3,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_011.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.939,
+  "evidence": [
+   "dl reference",
+   "dl",
+   "mg dl"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M51546818",
+    "evidence": "nt: Priya Nguyen\n\nPatient ID: M51546818\n\nCol"
+   },
+   "npi": {
+    "value": "1409768451",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1409768451\n\nCli"
+   },
+   "date": {
+    "value": "04/12/2026",
+    "evidence": ": M51546818\n\nCollection Date: 04/12/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Priya Nguyen",
+    "evidence": "Patient: Priya Nguyen"
+   }
+  },
+  "ocr_conf": 91.9,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_012.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.917,
+  "evidence": [
+   "dl reference",
+   "dl",
+   "mg"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M77744470",
+    "evidence": "ent: Anmed Singh\n\nPatient ID: M77744470\n\nCol"
+   },
+   "npi": {
+    "value": "1428971850",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1428971850\n\nCli"
+   },
+   "date": {
+    "value": "01/03/2026",
+    "evidence": ": M77744470\n\nCollection Date: 01/03/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "J45.909",
+    "evidence": "ICD-10): J45.909"
+   },
+   "patient_name": {
+    "value": "Anmed Singh",
+    "evidence": "Patient: Anmed Singh"
+   }
+  },
+  "ocr_conf": 88.2,
+  "needs_review": true,
+  "issues": [
+   "name does not match eligibility file"
+  ]
+ },
+ {
+  "file": "lab_report_013.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.932,
+  "evidence": [
+   "dl reference",
+   "dl",
+   "reference"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M21339077",
+    "evidence": "ient: Rosa Singh\n\nPatient ID: M21339077\n\nCol"
+   },
+   "npi": {
+    "value": "1820673058",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1820673058\n\nCli"
+   },
+   "date": {
+    "value": "10/17/2026",
+    "evidence": ": M21339077\n\nCollection Date: 10/17/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Rosa Singh",
+    "evidence": "Patient: Rosa Singh"
+   }
+  },
+  "ocr_conf": 92.2,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_014.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.932,
+  "evidence": [
+   "mg",
+   "dl reference",
+   "mg dl"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M15877134",
+    "evidence": "atient: Rosa Kim\n\nPatient ID: M15877134\n\nCol"
+   },
+   "npi": {
+    "value": "1149580406",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1149580406\n\nCli"
+   },
+   "date": {
+    "value": "12/17/2026",
+    "evidence": ": M15877134\n\nCollection Date: 12/17/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Rosa Kim",
+    "evidence": "Patient: Rosa Kim"
+   }
+  },
+  "ocr_conf": 92.6,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_015.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.934,
+  "evidence": [
+   "mg",
+   "mg dl",
+   "dl"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M21420815",
+    "evidence": "ent: James Singh\n\nPatient ID: M21420815\n\nCol"
+   },
+   "npi": {
+    "value": "1404390778",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1404390778\n\nCli"
+   },
+   "date": {
+    "value": "01/02/2026",
+    "evidence": ": M21420815\n\nCollection Date: 01/02/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "James Singh",
+    "evidence": "Patient: James Singh"
+   }
+  },
+  "ocr_conf": 92.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_016.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.931,
+  "evidence": [
+   "dl",
+   "dl reference",
+   "mg"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M45405683",
+    "evidence": "ent: Priya Moore\n\nPatient ID: M45405683\n\nCol"
+   },
+   "npi": {
+    "value": "1098721895",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1098721895\n\nCli"
+   },
+   "date": {
+    "value": "01/15/2026",
+    "evidence": ": M45405683\n\nCollection Date: 01/15/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "patient_name": {
+    "value": "Priya Moore",
+    "evidence": "Patient: Priya Moore"
+   }
+  },
+  "ocr_conf": 91.6,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_017.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.925,
+  "evidence": [
+   "dl",
+   "dl reference",
+   "reference"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M19992509",
+    "evidence": "nt: Elena Miller\n\nPatient ID: M19992509\n\nCol"
+   },
+   "npi": {
+    "value": "1794384899",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1794384899\n\nCli"
+   },
+   "date": {
+    "value": "05/08/2026",
+    "evidence": ": M19992509\n\nCollection Date: 05/08/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Elena Miller",
+    "evidence": "Patient: Elena Miller"
+   }
+  },
+  "ocr_conf": 93.2,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_018.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.928,
+  "evidence": [
+   "reference",
+   "dl reference",
+   "dl"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M74291655",
+    "evidence": "nt: Victor Patel\n\nPatient ID: M74291655\n\nCol"
+   },
+   "npi": {
+    "value": "1083184731",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1083184731\n\nCli"
+   },
+   "date": {
+    "value": "11/10/2026",
+    "evidence": ": M74291655\n\nCollection Date: 11/10/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "patient_name": {
+    "value": "Victor Patel",
+    "evidence": "Patient: Victor Patel"
+   }
+  },
+  "ocr_conf": 92.1,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "lab_report_019.pdf",
+  "label": "lab_report",
+  "predicted": "lab_report",
+  "confidence": 0.924,
+  "evidence": [
+   "mg",
+   "mg dl",
+   "reference"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M11673589",
+    "evidence": "atient: Rosa Kim\n\nPatient iD: M11673589\n\nCol"
+   },
+   "npi": {
+    "value": "1743228175",
+    "evidence": "/2026\n\nOrdering Provider NPI: 1743228175\n\nCli"
+   },
+   "date": {
+    "value": "08/02/2026",
+    "evidence": ": M11673589\n\nCollection Date: 08/02/2026\n\nOrd"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Rosa Kim",
+    "evidence": "Patient: Rosa Kim"
+   }
+  },
+  "ocr_conf": 91.8,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_000.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.927,
+  "evidence": [
+   "request",
+   "requested",
+   "health plan"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M31667923",
+    "evidence": "Name: Kevin Moore\n\nMember ID: M31667923\n\nReq"
+   },
+   "npi": {
+    "value": "1157413274",
+    "evidence": "026\n\nRequesting Provider NPI: 1157413274\n\nDia"
+   },
+   "date": {
+    "value": "09/01/2026",
+    "evidence": "ID: M31667923\n\nRequest Date: 09/01/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Kevin Moore",
+    "evidence": "Member Name: Kevin Moore"
+   }
+  },
+  "ocr_conf": 94.3,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_001.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.911,
+  "evidence": [
+   "requested",
+   "request",
+   "medical"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M45046288",
+    "evidence": "Name: Rosa Patel\n\nMember ID: M45046288\n\nReq"
+   },
+   "npi": {
+    "value": "1571866729",
+    "evidence": "026\n\nRequesting Provider NPI: 1571866729\n\nDia"
+   },
+   "date": {
+    "value": "09/12/2026",
+    "evidence": "ID: M45046288\n\nRequest Date: 09/12/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Rosa Patel",
+    "evidence": "Member Name: Rosa Patel"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_002.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.901,
+  "evidence": [
+   "requested",
+   "request",
+   "medical necessity"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M42130069",
+    "evidence": "ame: Priya Garcia\n\nMember ID: M42130069\n\nReq"
+   },
+   "date": {
+    "value": "07/24/2026",
+    "evidence": "ID: M42130069\n\nRequest Date: 07/24/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Priya Garcia",
+    "evidence": "Member Name: Priya Garcia"
+   }
+  },
+  "ocr_conf": 95.2,
+  "needs_review": true,
+  "issues": [
+   "npi not extracted"
+  ]
+ },
+ {
+  "file": "prior_auth_003.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.921,
+  "evidence": [
+   "request",
+   "requested",
+   "requested service"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M47502921",
+    "evidence": "ame: James Carter\n\nMember ID: M47502921\n\nReq"
+   },
+   "npi": {
+    "value": "1480207058",
+    "evidence": "026\n\nRequesting Provider NPI: 1480207058\n\nDia"
+   },
+   "date": {
+    "value": "08/09/2026",
+    "evidence": "ID: M47502921\n\nRequest Date: 08/09/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "James Carter",
+    "evidence": "Member Name: James Carter"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_004.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.926,
+  "evidence": [
+   "requested",
+   "request",
+   "request date"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M39589952",
+    "evidence": "Name: Grace Patel\n\nMember ID: M39589952\n\nReq"
+   },
+   "npi": {
+    "value": "1219444228",
+    "evidence": "026\n\nRequesting Provider NPI: 1219444228\n\nDia"
+   },
+   "date": {
+    "value": "02/08/2026",
+    "evidence": "ID: M39589952\n\nRequest Date: 02/08/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Grace Patel",
+    "evidence": "Member Name: Grace Patel"
+   }
+  },
+  "ocr_conf": 95.3,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_005.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.9,
+  "evidence": [
+   "requested",
+   "request",
+   "medical"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M97641229",
+    "evidence": "Name: James Moore\n\nMember ID: M97641229\n\nReq"
+   },
+   "npi": {
+    "value": "1976865762",
+    "evidence": "026\n\nRequesting Provider NPI: 1976865762\n\nDia"
+   },
+   "date": {
+    "value": "06/26/2026",
+    "evidence": "ID: M97641229\n\nRequest Date: 06/26/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "James Moore",
+    "evidence": "Member Name: James Moore"
+   }
+  },
+  "ocr_conf": 95.2,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_006.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.888,
+  "evidence": [
+   "request",
+   "requested",
+   "urgency"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M33960779",
+    "evidence": "Name: Ahmed Moore\n\nMember ID: M33960779\n\nReq"
+   },
+   "npi": {
+    "value": "1859877752",
+    "evidence": "026\n\nRequesting Provider NPI: 1859877752\n\nDia"
+   },
+   "date": {
+    "value": "07/26/2026",
+    "evidence": "ID: M33960779\n\nRequest Date: 07/26/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Ahmed Moore",
+    "evidence": "Member Name: Ahmed Moore"
+   }
+  },
+  "ocr_conf": 95.1,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_007.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.898,
+  "evidence": [
+   "request",
+   "requested",
+   "urgency"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M21397668",
+    "evidence": "Name: Omar Wilson\nMember ID: M21397668\nRequ"
+   },
+   "npi": {
+    "value": "1162296831",
+    "evidence": "2026\nRequesting Provider NPI: 1162296831\nDiag"
+   },
+   "date": {
+    "value": "12/06/2026",
+    "evidence": "r ID: M21397668\nRequest Date: 12/06/2026\nRequ"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Omar Wilson",
+    "evidence": "Member Name: Omar Wilson"
+   }
+  },
+  "ocr_conf": 94.5,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_008.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.907,
+  "evidence": [
+   "requested",
+   "request",
+   "request health"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M98217056",
+    "evidence": "Name: David Moore\n\nMember ID: M98217056\n\nReq"
+   },
+   "npi": {
+    "value": "1022974508",
+    "evidence": "026\n\nRequesting Provider NPI: 1022974508\n\nDia"
+   },
+   "date": {
+    "value": "06/05/2026",
+    "evidence": "ID: M98217056\n\nRequest Date: 06/05/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "patient_name": {
+    "value": "David Moore",
+    "evidence": "Member Name: David Moore"
+   }
+  },
+  "ocr_conf": 94.8,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_009.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.93,
+  "evidence": [
+   "requested",
+   "request",
+   "necessity review"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M68224916",
+    "evidence": "r Name: Linda Kim\n\nMember ID: M68224916\n\nReq"
+   },
+   "npi": {
+    "value": "1228470563",
+    "evidence": "026\n\nRequesting Provider NPI: 1228470563\n\nDia"
+   },
+   "date": {
+    "value": "04/27/2026",
+    "evidence": "ID: M68224916\n\nRequest Date: 04/27/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Linda Kim",
+    "evidence": "Member Name: Linda Kim"
+   }
+  },
+  "ocr_conf": 94.8,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_010.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.916,
+  "evidence": [
+   "requested",
+   "request",
+   "clinical justification"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M44811353",
+    "evidence": "Name: Priya Ortiz\n\nMember ID: M44811353\n\nReq"
+   },
+   "npi": {
+    "value": "1963902334",
+    "evidence": "026\n\nRequesting Provider NPI: 1963902334\n\nDia"
+   },
+   "date": {
+    "value": "09/14/2026",
+    "evidence": "ID: M44811353\n\nRequest Date: 09/14/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Priya Ortiz",
+    "evidence": "Member Name: Priya Ortiz"
+   }
+  },
+  "ocr_conf": 95.3,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_011.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.869,
+  "evidence": [
+   "request",
+   "requested",
+   "urgency"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M81380338",
+    "evidence": "er Name: Nina Kim\n\nMember ID: M81380338\n\nReq"
+   },
+   "npi": {
+    "value": "1833767140",
+    "evidence": "026\n\nRequesting Provider NPI: 1833767140\n\nDia"
+   },
+   "date": {
+    "value": "03/17/2026",
+    "evidence": "ID: M81380338\n\nRequest Date: 03/17/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "patient_name": {
+    "value": "Nina Kim",
+    "evidence": "Member Name: Nina Kim"
+   }
+  },
+  "ocr_conf": 95.4,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_012.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.886,
+  "evidence": [
+   "requested",
+   "request",
+   "prior authorization"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M33131984",
+    "evidence": "r Name: James Kim\n\nMember ID: M33131984\n\nReq"
+   },
+   "npi": {
+    "value": "1066309234",
+    "evidence": "026\n\nRequesting Provider NPI: 1066309234\n\nDia"
+   },
+   "date": {
+    "value": "03/16/2026",
+    "evidence": "ID: M33131984\n\nRequest Date: 03/16/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "patient_name": {
+    "value": "James Kim",
+    "evidence": "Member Name: James Kim"
+   }
+  },
+  "ocr_conf": 94.7,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_013.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.884,
+  "evidence": [
+   "requested",
+   "request",
+   "necessity review"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M85201674",
+    "evidence": "Name: Elena Lopez\n\nMember ID: M85201674\n\nReq"
+   },
+   "npi": {
+    "value": "1829209046",
+    "evidence": "026\n\nRequesting Provider NPI: 1829209046\n\nDia"
+   },
+   "date": {
+    "value": "01/08/2026",
+    "evidence": "ID: M85201674\n\nRequest Date: 01/08/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Elena Lopez",
+    "evidence": "Member Name: Elena Lopez"
+   }
+  },
+  "ocr_conf": 94.4,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_014.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.881,
+  "evidence": [
+   "requested",
+   "request",
+   "clinical justification"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M18505221",
+    "evidence": "Name: Omar Carter\n\nMember !D: M18505221\n\nReq"
+   },
+   "npi": {
+    "value": "1549929199",
+    "evidence": "026\n\nRequesting Provider NPI: 1549929199\n\nDia"
+   },
+   "date": {
+    "value": "08/11/2026",
+    "evidence": "!D: M18505221\n\nRequest Date: 08/11/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "patient_name": {
+    "value": "Omar Carter",
+    "evidence": "Member Name: Omar Carter"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_015.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.917,
+  "evidence": [
+   "requested",
+   "request",
+   "clinical justification"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M78203564",
+    "evidence": "Name: Kevin Shah\n\nMember ID: M78203564\n\nReq"
+   },
+   "npi": {
+    "value": "1750779486",
+    "evidence": "026\n\nRequesting Provider NPI: 1750779486\n\nDia"
+   },
+   "date": {
+    "value": "09/26/2026",
+    "evidence": "ID: M78203564\n\nRequest Date: 09/26/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Kevin Shah",
+    "evidence": "Member Name: Kevin Shah"
+   }
+  },
+  "ocr_conf": 95.3,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_016.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.909,
+  "evidence": [
+   "requested",
+   "request",
+   "plan"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M28405872",
+    "evidence": "Name: Ahmed Shah\n\nMember ID: M28405872\n\nReq"
+   },
+   "npi": {
+    "value": "1077895777",
+    "evidence": "026\n\nRequesting Provider NPI: 1077895777\n\nDia"
+   },
+   "date": {
+    "value": "07/04/2026",
+    "evidence": "ID: M28405872\n\nRequest Date: 07/04/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Ahmed Shah",
+    "evidence": "Member Name: Ahmed Shah"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_017.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.902,
+  "evidence": [
+   "requested",
+   "request",
+   "request health"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M38546741",
+    "evidence": "Name: Nina Patel\n\nMember !D: M38546741\n\nReq"
+   },
+   "npi": {
+    "value": "1153522529",
+    "evidence": "026\n\nRequesting Provider NPI: 1153522529\n\nDia"
+   },
+   "date": {
+    "value": "11/10/2026",
+    "evidence": "!D: M38546741\n\nRequest Date: 11/10/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "patient_name": {
+    "value": "Nina Patel",
+    "evidence": "Member Name: Nina Patel"
+   }
+  },
+  "ocr_conf": 93.3,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_018.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.901,
+  "evidence": [
+   "request",
+   "requested",
+   "plan"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M39472579",
+    "evidence": "Name: David Shah\n\nMember ID: M39472579\n\nReq"
+   },
+   "npi": {
+    "value": "1717080188",
+    "evidence": "026\n\nRequesting Provider NPI: 1717080188\n\nDia"
+   },
+   "date": {
+    "value": "12/04/2026",
+    "evidence": "ID: M39472579\n\nRequest Date: 12/04/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "David Shah",
+    "evidence": "Member Name: David Shah"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "prior_auth_019.pdf",
+  "label": "prior_auth",
+  "predicted": "prior_auth",
+  "confidence": 0.916,
+  "evidence": [
+   "request",
+   "requested",
+   "justification attached"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M79203339",
+    "evidence": "Name: Susan Reyes\n\nMember ID: M79203339\n\nReq"
+   },
+   "npi": {
+    "value": "1342014228",
+    "evidence": "026\n\nRequesting Provider NPI: 1342014228\n\nDia"
+   },
+   "date": {
+    "value": "07/11/2026",
+    "evidence": "ID: M79203339\n\nRequest Date: 07/11/2026\n\nReq"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Susan Reyes",
+    "evidence": "Member Name: Susan Reyes"
+   }
+  },
+  "ocr_conf": 94.9,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_000.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.9,
+  "evidence": [
+   "referring",
+   "dear",
+   "dear colleague"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M72531718",
+    "evidence": "26\n\nRe: Rosa Shah\n\nMember ID: M72531718\n\nRef"
+   },
+   "npi": {
+    "value": "1334658118",
+    "evidence": "1718\n\nReferring Provider NPI: 1334658118\n\nDia"
+   },
+   "date": {
+    "value": "08/25/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 08/25/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "patient_name": {
+    "value": "Rosa Shah",
+    "evidence": "Re: Rosa Shah"
+   }
+  },
+  "ocr_conf": 93.5,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_001.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.908,
+  "evidence": [
+   "referring",
+   "attached history",
+   "seeing patient"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M48867961",
+    "evidence": "Re: Elena Carter\n\nMember ID: M48867961\n\nRef"
+   },
+   "npi": {
+    "value": "1415375252",
+    "evidence": "7961\n\nReferring Provider NPI: 1415375252\n\nDia"
+   },
+   "date": {
+    "value": "08/03/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 08/03/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "patient_name": {
+    "value": "Elena Carter",
+    "evidence": "Re: Elena Carter"
+   }
+  },
+  "ocr_conf": 93.4,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_002.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.896,
+  "evidence": [
+   "referring",
+   "evaluation management",
+   "management"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M88043900",
+    "evidence": "Re: Ahmed Patel\n\nMember ID: M88043900\n\nRef"
+   },
+   "npi": {
+    "value": "1386067715",
+    "evidence": "3900\n\nReferring Provider NPI: 1386067715\n\nDia"
+   },
+   "date": {
+    "value": "02/05/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 02/05/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Ahmed Patel",
+    "evidence": "Re: Ahmed Patel"
+   }
+  },
+  "ocr_conf": 93.7,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_003.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.917,
+  "evidence": [
+   "referring",
+   "seeing patient",
+   "referring patient"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M59014774",
+    "evidence": "Re: Kevin Lopez\n\nMember 1D: M59014774\n\nRef"
+   },
+   "npi": {
+    "value": "1170795036",
+    "evidence": "4774\n\nReferring Provider NPI: 1170795036\n\nDia"
+   },
+   "date": {
+    "value": "04/16/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 04/16/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Kevin Lopez",
+    "evidence": "Re: Kevin Lopez"
+   }
+  },
+  "ocr_conf": 93.5,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_004.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.915,
+  "evidence": [
+   "referring",
+   "history",
+   "referring provider"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M64414461",
+    "evidence": "6\n\nRe: Elena Shah\n\nMember ID: M64414461\n\nRef"
+   },
+   "npi": {
+    "value": "1403840901",
+    "evidence": "4461\n\nReferring Provider NPI: 1403840901\n\nDia"
+   },
+   "date": {
+    "value": "05/24/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 05/24/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Elena Shah",
+    "evidence": "Re: Elena Shah"
+   }
+  },
+  "ocr_conf": 92.8,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_005.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.929,
+  "evidence": [
+   "referring",
+   "thank seeing",
+   "colleague"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M10233724",
+    "evidence": "Re: Linda Ortiz\n\nMember ID: M10233724\n\nRef"
+   },
+   "npi": {
+    "value": "1994713200",
+    "evidence": "3724\n\nReferring Provider NPI: 1994713200\n\nDia"
+   },
+   "date": {
+    "value": "06/25/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 06/25/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "J45.909",
+    "evidence": "ICD-10): J45.909"
+   },
+   "patient_name": {
+    "value": "Linda Ortiz",
+    "evidence": "Re: Linda Ortiz"
+   }
+  },
+  "ocr_conf": 93.8,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_006.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.924,
+  "evidence": [
+   "referring",
+   "dear colleague",
+   "recent"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M43985568",
+    "evidence": "Re: James Davis\n\nMember ID: M43985568\n\nRef"
+   },
+   "npi": {
+    "value": "1082034622",
+    "evidence": "5568\n\nReferring Provider NPI: 1082034622\n\nDia"
+   },
+   "date": {
+    "value": "06/03/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 06/03/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "James Davis",
+    "evidence": "Re: James Davis"
+   }
+  },
+  "ocr_conf": 93.4,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_007.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.913,
+  "evidence": [
+   "referring",
+   "recent results",
+   "recent"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M16478434",
+    "evidence": "Re: Nina Miller\n\nMember ID: M16478434\n\nRef"
+   },
+   "npi": {
+    "value": "1267710374",
+    "evidence": "8434\n\nReferring Provider NPI: 1267710374\n\nDia"
+   },
+   "date": {
+    "value": "05/04/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 05/04/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "patient_name": {
+    "value": "Nina Miller",
+    "evidence": "Re: Nina Miller"
+   }
+  },
+  "ocr_conf": 93.7,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_008.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.902,
+  "evidence": [
+   "referring",
+   "seeing patient",
+   "referral"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M35481107",
+    "evidence": "6\n\nRe: Nina Ortiz\n\nMember ID: M35481107\n\nRef"
+   },
+   "npi": {
+    "value": "1980781426",
+    "evidence": "1107\n\nReferring Provider NPI: 1980781426\n\nDia"
+   },
+   "date": {
+    "value": "06/26/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 06/26/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Nina Ortiz",
+    "evidence": "Re: Nina Ortiz"
+   }
+  },
+  "ocr_conf": 92.1,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_009.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.911,
+  "evidence": [
+   "referring",
+   "history recent",
+   "seeing"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M16640560",
+    "evidence": "Re: Ahmed Patel\n\nMember 1D: M16640560\n\nRef"
+   },
+   "npi": {
+    "value": "1692016625",
+    "evidence": "0560\n\nReferring Provider NPI: 1692016625\nDiag"
+   },
+   "date": {
+    "value": "12/14/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 12/14/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Ahmed Patel",
+    "evidence": "Re: Ahmed Patel"
+   }
+  },
+  "ocr_conf": 92.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_010.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.926,
+  "evidence": [
+   "referring",
+   "dear colleague",
+   "dear"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M83834272",
+    "evidence": "Re: Elena Nguyen\n\nMember ID: M83834272\n\nRef"
+   },
+   "npi": {
+    "value": "1302522508",
+    "evidence": "4272\n\nReferring Provider NPI: 1302522508\n\nDia"
+   },
+   "date": {
+    "value": "03/06/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 03/06/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "Elena Nguyen",
+    "evidence": "Re: Elena Nguyen"
+   }
+  },
+  "ocr_conf": 92.7,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_011.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.927,
+  "evidence": [
+   "referring",
+   "dear colleague",
+   "referral"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M64520484",
+    "evidence": "Re: Kevin Miller\n\nMember ID: M64520484\n\nRef"
+   },
+   "npi": {
+    "value": "1718200127",
+    "evidence": "0484\n\nReferring Provider NPI: 1718200127\n\nDia"
+   },
+   "date": {
+    "value": "11/08/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 11/08/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "J45.909",
+    "evidence": "ICD-10): J45.909"
+   },
+   "patient_name": {
+    "value": "Kevin Miller",
+    "evidence": "Re: Kevin Miller"
+   }
+  },
+  "ocr_conf": 91.6,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_012.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.889,
+  "evidence": [
+   "referring",
+   "recent results",
+   "recent"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M96329518",
+    "evidence": "Re: Linda Brown\n\nMember ID: M96329518\n\nRef"
+   },
+   "npi": {
+    "value": "1590973051",
+    "evidence": "9518\n\nReferring Provider NPI: 1590973051\n\nDia"
+   },
+   "date": {
+    "value": "03/03/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 03/03/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Linda Brown",
+    "evidence": "Re: Linda Brown"
+   }
+  },
+  "ocr_conf": 94.3,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_013.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.91,
+  "evidence": [
+   "referring",
+   "recent",
+   "dear"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M70392668",
+    "evidence": "6\n\nRe: Omar Ortiz\n\nMember ID: M70392668\n\nRef"
+   },
+   "npi": {
+    "value": "1097403960",
+    "evidence": "2668\n\nReferring Provider NPI: 1097403960\n\nDia"
+   },
+   "date": {
+    "value": "07/05/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 07/05/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "N18.3",
+    "evidence": "ICD-10): N18.3"
+   },
+   "patient_name": {
+    "value": "Omar Ortiz",
+    "evidence": "Re: Omar Ortiz"
+   }
+  },
+  "ocr_conf": 95.0,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_014.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.93,
+  "evidence": [
+   "referring",
+   "dear",
+   "dear colleague"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M52854075",
+    "evidence": "Re: Daniel Patel\n\nMember ID: M52854075\n\nRef"
+   },
+   "npi": {
+    "value": "1952679003",
+    "evidence": "4075\n\nReferring Provider NPI: 1952679003\n\nDia"
+   },
+   "date": {
+    "value": "04/12/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 04/12/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "J45.909",
+    "evidence": "ICD-10): J45.909"
+   },
+   "patient_name": {
+    "value": "Daniel Patel",
+    "evidence": "Re: Daniel Patel"
+   }
+  },
+  "ocr_conf": 92.8,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_015.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.917,
+  "evidence": [
+   "referring",
+   "dear",
+   "dear colleague"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M65550512",
+    "evidence": "Re: Nina Wilson\n\nMember ID: M65550512\n\nRef"
+   },
+   "npi": {
+    "value": "1363142814",
+    "evidence": "0512\n\nReferring Provider NPI: 1363142814\n\nDia"
+   },
+   "date": {
+    "value": "12/17/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 12/17/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "I10",
+    "evidence": "ICD-10): 110"
+   },
+   "patient_name": {
+    "value": "Nina Wilson",
+    "evidence": "Re: Nina Wilson"
+   }
+  },
+  "ocr_conf": 92.6,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_016.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.92,
+  "evidence": [
+   "referring",
+   "results thank",
+   "history"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M87078659",
+    "evidence": "Re: Elena Miller\n\nMember ID: M87078659\n\nRef"
+   },
+   "npi": {
+    "value": "1676056741",
+    "evidence": "8659\n\nReferring Provider NPI: 1676056741\n\nDia"
+   },
+   "date": {
+    "value": "06/05/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 06/05/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Elena Miller",
+    "evidence": "Re: Elena Miller"
+   }
+  },
+  "ocr_conf": 94.3,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_017.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.921,
+  "evidence": [
+   "referring",
+   "dear",
+   "dear colleague"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M43346884",
+    "evidence": "Re: Robert Miller\n\nMember ID: M43346884\n\nRef"
+   },
+   "npi": {
+    "value": "1335024640",
+    "evidence": "6884\n\nReferring Provider NPI: 1335024640\n\nDia"
+   },
+   "date": {
+    "value": "07/13/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 07/13/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "F41.1",
+    "evidence": "ICD-10): F41.1"
+   },
+   "patient_name": {
+    "value": "Robert Miller",
+    "evidence": "Re: Robert Miller"
+   }
+  },
+  "ocr_conf": 94.2,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_018.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.921,
+  "evidence": [
+   "referring",
+   "referral",
+   "dear"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M67069361",
+    "evidence": "Re: David Nguyen\n\nMember ID: M67069361\n\nRef"
+   },
+   "npi": {
+    "value": "1000191870",
+    "evidence": "9361\n\nReferring Provider NPI: 1000191870\n\nDia"
+   },
+   "date": {
+    "value": "12/25/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 12/25/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "M54.5",
+    "evidence": "ICD-10): M54.5"
+   },
+   "patient_name": {
+    "value": "David Nguyen",
+    "evidence": "Re: David Nguyen"
+   }
+  },
+  "ocr_conf": 93.1,
+  "needs_review": false,
+  "issues": []
+ },
+ {
+  "file": "referral_019.pdf",
+  "label": "referral",
+  "predicted": "referral",
+  "confidence": 0.892,
+  "evidence": [
+   "referring",
+   "seeing",
+   "seeing patient"
+  ],
+  "fields": {
+   "member_id": {
+    "value": "M70257105",
+    "evidence": "Re: Victor Shah\n\nMember ID: M70257105\n\nRef"
+   },
+   "npi": {
+    "value": "1163282031",
+    "evidence": "7105\n\nReferring Provider NPI: 1163282031\n\nDia"
+   },
+   "date": {
+    "value": "04/26/2026",
+    "evidence": "REFERRAL LETTER\n\nDate: 04/26/2026\n\nRe:"
+   },
+   "icd10": {
+    "value": "E11.9",
+    "evidence": "ICD-10): E11.9"
+   },
+   "patient_name": {
+    "value": "Victor Shah",
+    "evidence": "Re: Victor Shah"
+   }
+  },
+  "ocr_conf": 94.5,
+  "needs_review": false,
+  "issues": []
+ }
+]

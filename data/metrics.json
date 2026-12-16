@@ -1,0 +1,17 @@
+{
+ "documents": 100,
+ "doc_types": 5,
+ "classification_accuracy": 1.0,
+ "field_exact_match": 0.985,
+ "fields_checked": 520,
+ "per_field": {
+  "member_id": 1.0,
+  "npi": 0.99,
+  "date": 1.0,
+  "icd10": 0.96,
+  "amount": 1.0,
+  "patient_name": 0.97
+ },
+ "routed_to_review": 8,
+ "mean_ocr_conf": 93.9
+}

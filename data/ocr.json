@@ -1,0 +1,502 @@
+[
+ {
+  "file": "claim_000.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Blue Shield Health\n\nPatient Name: Daniel Kim\n\nMember ID: M62992312\n\nDate of Service: 11/02/2026\n\nRendering Provider NPI: 1392655486\n\nDiagnosis Code (ICD-10): E11.9 Type 2 diabetes\nProcedure (CPT): 97110 Therapeutic exercise\n\nTotal Charge: $555.64\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 95.4
+ },
+ {
+  "file": "claim_001.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Blue Shield Health\n\nPatient Name: Ahmed Nguyen\n\nMember ID: M21535642\n\nDate of Service: 07/14/2026\n\nRendering Provider NPI: 1591682483\n\nDiagnosis Code (ICD-10): E11.9 Type 2 diabetes\nProcedure (CPT): 80053 Metabolic panel\n\nTotal Charge: $3557.07\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "claim_002.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Humana Gold\n\nPatient Name: Linda Singh\n\nMember ID: M94641177\n\nDate of Service: 11/19/2026\n\nRendering Provider NPI: 1425932421\n\nDiagnosis Code (ICD-10): E11.9 Type 2 diabetes\nProcedure (CPT): 97110 Therapeutic exercise\nTotal Charge: $486.28\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 93.8
+ },
+ {
+  "file": "claim_003.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Humana Gold\n\nPatient Name: Maria Kim\n\nMember ID: M48870700\n\nDate of Service: 07/05/2026\n\nRendering Provider NPI: 1331229838\n\nDiagnosis Code (ICD-10): N18.3 Chronic kidney disease\nProcedure (CPT): 99213 Office visit\n\nTotal Charge: $4669.87\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 94.5
+ },
+ {
+  "file": "claim_004.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Blue Shield Health\n\nPatient Name: Susan Lopez\n\nMember ID: M88061052\n\nDate of Service: 10/21/2026\n\nRendering Provider NPI: 1588136138\n\nDiagnosis Code (ICD-10): 110 Hypertension\nProcedure (CPT): 72148 MRI lumbar spine\n\nTotal Charge: $594.72\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 95.2
+ },
+ {
+  "file": "claim_005.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Cigna Select\n\nPatient Name: Maria Garcia\n\nMember ID: M76627625\n\nDate of Service: 11/18/2026\n\nRendering Provider NPI: 1628742260\n\nDiagnosis Code (ICD-10): M54.5 Low back pain\nProcedure (CPT): 72148 MRI lumbar spine\n\nTotal Charge: $3792.46\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "claim_006.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Humana Gold\n\nPatient Name: Rosa Singh\n\nMember ID: M34127884\n\nDate of Service: 12/25/2026\n\nRendering Provider NPI: 1322390037\n\nDiagnosis Code (ICD-10): 110 Hypertension\nProcedure (CPT): 99213 Office visit\n\nTotal Charge: $4382.63\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 95.1
+ },
+ {
+  "file": "claim_007.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Cigna Select\n\nPatient Name: Daniel Shah\n\nMember ID: M48646352\n\nDate of Service: 10/03/2026\n\nRendering Provider NPI: 1177126709\n\nDiagnosis Code (ICD-10): E11.9 Type 2 diabetes\nProcedure (CPT): 97110 Therapeutic exercise\n\nTotal Charge: $2882.19\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 94.7
+ },
+ {
+  "file": "claim_008.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Aetna Plus\n\nPatient Name: Elena Reyes\n\nMember 1D: M15262308\n\nDate of Service: 11/03/2026\n\nRendering Provider NPI: 1365203600\n\nDiagnosis Code (ICD-10): N18.3 Chronic kidney disease\nProcedure (CPT): 97110 Therapeutic exercise\n\nTotal Charge: $2948.76\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 94.7
+ },
+ {
+  "file": "claim_009.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Blue Shield Health\n\nPatient Name: Elena Shah\n\nMember ID: M19229206\n\nDate of Service: 02/09/2026\n\nRendering Provider NPI: 1785076355\n\nDiagnosis Code (ICD-10): M54.5 Low back pain\nProcedure (CPT): 99213 Office visit\n\nTotal Charge: $2616.82\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 94.9
+ },
+ {
+  "file": "claim_010.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Aetna Plus\nPatient Name: Omar Davis\nMember 1D: M61780050\nDate of Service: 11/12/2026\nRendering Provider NPI: 1180440569\nDiagnosis Code (ICD-10): 11.9 Type 2 diabetes\nProcedure (CPT): 93000 ECG\nTotal Charge: $1039.63\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 91.8
+ },
+ {
+  "file": "claim_011.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Cigna Select\n\nPatient Name: Maria Garcia\n\nMember ID: M48578460\n\nDate of Service: 03/24/2026\n\nRendering Provider NPI: 1984423924\n\nDiagnosis Code (ICD-10): 110 Hypertension\nProcedure (CPT): 93000 ECG\n\nTotal Charge: $4147.10\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 95.5
+ },
+ {
+  "file": "claim_012.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Humana Gold\n\nPatient Name: Susan Shah\n\nMember ID: M63907779\n\nDate of Service: 09/09/2026\n\nRendering Provider NPI: 1298952339\n\nDiagnosis Code (ICD-1 0): 110 Hypertension\nProcedure (CPT): 93000 ECG\nTotal Charge: $3482.45\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "claim_013.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: UnitedCare\n\nPatient Name: Victor Singh\n\nMember ID: M30256261\n\nDate of Service: 02/06/2026\n\nRendering Provider NPI: 1012952615\n\nDiagnosis Code (ICD-10): 110 Hypertension\nProcedure (CPT): 80053 Metabolic panel\n\nTotal Charge: $4052.75\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 95.3
+ },
+ {
+  "file": "claim_014.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Aetna Plus\n\nPatient Name: Susan Miller\n\nMember ID: M47840101\n\nDate of Service: 01/05/2026\n\nRendering Provider NPI: 1654781117\n\nDiagnosis Code (ICD-10): M54.5 Low back pain\nProcedure (CPT): 97110 Therapeutic exercise\nTotal Charge: $4719.40\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "claim_015.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Cigna Select\nPatient Name: David Nguyen\nMember ID: M71289682\nDate of Service: 11/26/2026\nRendering Provider NPI: 1428400257\nDiagnosis Code (ICD-10): N18.3 Chronic kidney disease\nProcedure (CPT): 93000 ECG\nTotal Charge: $3308.13\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 95.4
+ },
+ {
+  "file": "claim_016.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: UnitedCare\nPatient Name: Elena Wilson\nMember ID: M18354761\nDate of Service: 04/03/2026\nRendering Provider NPI: 1118034622\nDiagnosis Code (ICD-10): 110 Hypertension\nProcedure (CPT): 93000 ECG\nTotal Charge: $2865.76\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 94.5
+ },
+ {
+  "file": "claim_017.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Aetna Plus\n\nPatient Name: Maria Lopez\n\nMember 1D: M10031310\n\nDate of Service: 10/05/2026\n\nRendering Provider NPI: 1658995368\n\nDiagnosis Code (ICD-10): N1 8.3 Chronic kidney disease\nProcedure (CPT): 99213 Office visit\n\nTotal Charge: $288.09\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 94.1
+ },
+ {
+  "file": "claim_018.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Aetna Plus\n\nPatient Name: Ahmed Wilson\n\nMember ID: M29938108\n\nDate of Service: 11/09/2026\n\nRendering Provider NPI: 1509116260\n\nDiagnosis Code (ICD-10): J45.909 Asthma\nProcedure (CPT): 97110 Therapeutic exercise\nTotal Charge: $1086.14\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 95.1
+ },
+ {
+  "file": "claim_019.pdf",
+  "ocr_text": "HEALTH INSURANCE CLAIM FORM\nPayer: Blue Shield Health\n\nPatient Name: Elena Shah\n\nMember ID: M74477539\n\nDate of Service: 08/10/2026\n\nRendering Provider NPI; 1804956245\n\nDiagnosis Code (ICD-10): E11.9 Type 2 diabetes\nProcedure (CPT): 80053 Metabolic panel\n\nTotal Charge: $2886.94\n\nSignature of physician or supplier on file.\n",
+  "ocr_conf": 94.5
+ },
+ {
+  "file": "discharge_summary_000.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Linda Shah\n\nMRN / Member ID: M21408960\n\nDischarge Date: 09/25/2026\n\nAttending Physician NPI: 1249727470\n\nPrincipal Diagnosis (ICD-10): E11.9 Type 2 diabetes\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 93.4
+ },
+ {
+  "file": "discharge_summary_001.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Maria Davis\n\nMRN / Member ID: M27175419\n\nDischarge Date: 11/09/2026\n\nAttending Physician NPI: 1106778028\n\nPrincipal Diagnosis (ICD-1 0): N18.3 Chronic kidney disease\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with Patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 94.1
+ },
+ {
+  "file": "discharge_summary_002.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Robert Davis\n\nMRN / Member ID; M80388699\n\nDischarge Date: 10/07/2026\n\nAttending Physician NPI: 1848779167\n\nPrincipal Diagnosis (ICD-10): M54.5 Low back pain\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 94.5
+ },
+ {
+  "file": "discharge_summary_003.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: James Carter\n\nMRN / Member ID: M82138850\n\nDischarge Date: 05/15/2026\n\nAttending Physician NPI: 1510354022\n\nPrincipal Diagnosis (ICD-10): J45.909 Asthma\n\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 94.8
+ },
+ {
+  "file": "discharge_summary_004.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Priya Singh\n\nMRN / Member ID: M13930009\n\nDischarge Date: 07/23/2026\n\nAttending Physician NPI: 1023394024\n\nPrincipal Diagnosis (ICD-10): F41.1 Anxiety disorder\nHospital Course: patient admitted, treated and stabilized,\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 94.5
+ },
+ {
+  "file": "discharge_summary_005.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Anmed Moore\n\nMRN / Member ID: M96861466\n\nDischarge Date: 07/03/2026\n\nAttending Physician NPI: 1993383874\n\nPrincipal Diagnosis (ICD-10): J45.909 Asthma\n\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 93.7
+ },
+ {
+  "file": "discharge_summary_006.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Grace Singh\n\nMRN / Member ID: M76161750\n\nDischarge Date: 01/23/2026\n\nAttending Physician NPI: 1732900394\n\nPrincipal Diagnosis (ICD-10): J45.909 Asthma\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 94.9
+ },
+ {
+  "file": "discharge_summary_007.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Victor Garcia\n\nMRN / Member ID: M10906434\n\nDischarge Date: 05/24/2026\n\nAttending Physician NPI: 1532249109\n\nPrincipal Diagnosis (ICD-10): N18.3 Chronic kidney disease\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "discharge_summary_008.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Anmed Davis\n\nMRN / Member ID: M36029282\n\nDischarge Date: 04/15/2026\n\nAttending Physician NPI: 1117046515\n\nPrincipal Diagnosis (ICD-10): 110 Hypertension\n\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "discharge_summary_009.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Elena Brown\n\nMRN / Member ID: M39974058\n\nDischarge Date: 08/14/2026\n\nAttending Physician NPI: 1157177606\n\nPrincipal Diagnosis (ICD-10): F41.1 Anxiety disorder\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 94.9
+ },
+ {
+  "file": "discharge_summary_010.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Victor Nguyen\n\nMRN / Member ID: M38581541\n\nDischarge Date: 01/20/2026\n\nAttending Physician NPI: 1762204860\n\nPrincipal Diagnosis (ICD-10): 110 Hypertension\n\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 94.3
+ },
+ {
+  "file": "discharge_summary_011.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Maria Brown\n\nMRN / Member ID: M62790744\n\nDischarge Date: 08/23/2026\n\nAttending Physician NPI: 1177847876\n\nPrincipal Diagnosis (ICD-10): J45.909 Asthma\n\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 95.1
+ },
+ {
+  "file": "discharge_summary_012.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Daniel Garcia\n\nMRN / Member ID: M34899024\n\nDischarge Date: 11/17/2026\n\nAttending Physician NPI: 1334821846\n\nPrincipal Diagnosis (ICD-10): F41.1 Anxiety disorder\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "discharge_summary_013.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Victor Chen\n\nMRN / Member ID: M54519683\n\nDischarge Date: 08/06/2026\n\nAttending Physician NPI: 1300439865\n\nPrincipal Diagnosis (ICD-10): E11.9 Type 2 diabetes\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "discharge_summary_014.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Robert Chen\n\nMRN / Member ID: M66396028\n\nDischarge Date: 02/18/2026\n\nAttending Physician NPI: 1825419790\n\nPrincipal Diagnosis (ICD-10): 110 Hypertension\n\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 94.6
+ },
+ {
+  "file": "discharge_summary_015.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Rosa Reyes\n\nMRN / Member ID: M21778983\n\nDischarge Date: 01/23/2026\n\nAttending Physician NPI: 1581462375\n\nPrincipal Diagnosis (ICD-10): M54.5 Low back pain\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 95.1
+ },
+ {
+  "file": "discharge_summary_016.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Omar Garcia\n\nMRN / Member ID: M53393824\n\nDischarge Date: 06/24/2026\n\nAttending Physician NPI: 1266301978\n\nPrincipal Diagnosis (ICD-10): M54.5 Low back pain\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "discharge_summary_017.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Victor Nguyen\n\nMRN / Member ID: M60407838\n\nDischarge Date: 01/15/2026\n\nAttending Physician NPI: 1209316788\n\nPrincipal Diagnosis (ICD-10): E11.9 Type 2 diabetes\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 94.9
+ },
+ {
+  "file": "discharge_summary_018.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Robert Ortiz\n\nMRN / Member ID: M58717584\n\nDischarge Date: 05/11/2026\n\nAttending Physician NPI: 1801481577\n\nPrincipal Diagnosis (ICD-10): N18.3 Chronic kidney disease\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 94.9
+ },
+ {
+  "file": "discharge_summary_019.pdf",
+  "ocr_text": "DISCHARGE SUMMARY\n\nPatient: Daniel Miller\n\nMRN / Member ID: M49917141\n\nDischarge Date: 01/24/2026\n\nAttending Physician NPI: 1886930428\n\nPrincipal Diagnosis (ICD-10): N18.3 Chronic kidney disease\nHospital Course: patient admitted, treated and stabilized.\nDischarge Medications reviewed with patient.\n\nFollow-up with primary care within 7 days.\n",
+  "ocr_conf": 94.9
+ },
+ {
+  "file": "lab_report_000.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Grace Carter\n\nPatient ID: M55362865\n\nCollection Date: 09/15/2026\n\nOrdering Provider NPI: 1355943145\n\nClinical Indication (ICD-10): M54.5 Low back pain\nGlucose: 202 mg/dL Reference 70-99\nCreatinine: 1.72 mg/dL Reference 0.6-1.3\nHbAtc: 7.7 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 91.8
+ },
+ {
+  "file": "lab_report_001.pdf",
+  "ocr_text": "LABORATORY REPORT\nPatient: Robert Lopez\n\nPatient ID: M40675978\n\nCollection Date: 02/03/2026\n\nOrdering Provider NPI: 1972701309\n\nClinical Indication (ICD-10): J45.909 Asthma\nGlucose: 116 mg/dL Reference 70-99\nCreatinine: 1.09 mg/dL Reference 0.6-1.3\nHbAtc: 5.5 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 92.2
+ },
+ {
+  "file": "lab_report_002.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Nina Miller\n\nPatient ID: M64485395\n\nCollection Date: 03/18/2026\n\nOrdering Provider NPI: 1752067507\n\nClinical Indication (ICD-10): N18.3 Chronic kidney disease\nGlucose: 153 mg/dL Reference 70-99\n\nCreatinine: 0.76 mg/dL Reference 0.6-1.3\n\nHbAtc: 5.1 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 93.0
+ },
+ {
+  "file": "lab_report_003.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Susan Reyes\n\nPatient 1D: M19719255\n\nCollection Date: 05/01/2026\n\nOrdering Provider NPI: 1089917850\n\nClinical Indication (ICD-10): F41.4 Anxiety disorder\nGlucose: 225 mg/dL Reference 70-99\n\nCreatinine: 2.14 mg/dL Reference 0.6-1.3\n\nHbAtc: 5.2 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 89.8
+ },
+ {
+  "file": "lab_report_004.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Linda Shah\n\nPatient ID: M11549722\n\nCollection Date: 06/18/2026\n\nOrdering Provider NPI: 1138754074\n\nClinical Indication (ICD-10): M54.5 Low back pain\nGlucose: 81 mg/dL Reference 70-99\n\nCreatinine: 1.55 mg/dL. Reference 0.6-1.3\nHbAtc: 6.2 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 92.5
+ },
+ {
+  "file": "lab_report_005.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Linda Brown\n\nPatient ID: M45150991\n\nCollection Date: 01/06/2026\n\nOrdering Provider NPI: 1570249079\n\nClinical Indication (ICD-10): 110 Hypertension\nGlucose: 122 mg/dL Reference 70-99\nCreatinine: 1.12 mg/dL Reference 0.6-1.3\nHbAtc: 7.7 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 92.7
+ },
+ {
+  "file": "lab_report_006.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Susan Miller\n\nPatient ID: M56573688\n\nCollection Date: 01/09/2026\n\nOrdering Provider NPI: 1787139069\n\nClinical Indication (ICD-10): E11.9 Type 2 diabetes\nGlucose: 199 mg/dL. Reference 70-99\n\nCreatinine: 1.59 mg/dL Reference 0.6-1.3\n\nHbAtc: 5.9 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 92.4
+ },
+ {
+  "file": "lab_report_007.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Elena Singh\n\nPatient ID: M70002780\n\nCollection Date: 02/22/2026\n\nOrdering Provider NPI: 1586162372\n\nClinical Indication (ICD-10): F41.1 Anxiety disorder\nGlucose: 170 mg/dL Reference 70-99\n\nCreatinine: 2.35 mg/dL Reference 0.6-1.3\n\nHbAtc: 6.6 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 92.5
+ },
+ {
+  "file": "lab_report_008.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Ahmed Singh\n\nPatient ID: M55997036\n\nCollection Date: 04/27/2026\n\nOrdering Provider NPI: 1373181306\n\nClinical Indication (ICD-10): F41.1 Anxiety disorder\nGlucose: 83 mg/dL. Reference 70-99\n\nCreatinine: 2.11 mg/dL Reference 0.6-1.3\n\nHbAtc: 4.9 %\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 91.3
+ },
+ {
+  "file": "lab_report_009.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Kevin Reyes\n\nPatient ID: M31910577\n\nCollection Date: 01/03/2026\n\nOrdering Provider NPI: 1719990380\n\nClinical Indication (ICD-10): F41.1 Anxiety disorder\nGlucose: 142 mg/dL Reference 70-99\n\nCreatinine: 1.68 mg/dL Reference 0.6-1.3\n\nHbAtc: 8.7 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 93.2
+ },
+ {
+  "file": "lab_report_010.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Maria Shah\n\nPatient 1D: M34877528\n\nCollection Date: 03/09/2026\n\nOrdering Provider NPI: 1390993793\n\nClinical Indication (ICD-10): M54.5 Low back pain\nGlucose: 154 mg/dL Reference 70-99\nCreatinine: 2.35 mg/dL Reference 0.6-1 3\nHbAtc: 7.9 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 90.3
+ },
+ {
+  "file": "lab_report_011.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Priya Nguyen\n\nPatient ID: M51546818\n\nCollection Date: 04/12/2026\n\nOrdering Provider NPI: 1409768451\n\nClinical Indication (ICD-10): 110 Hypertension\nGlucose: 91 mg/dL Reference 70-99\nCreatinine: 1.45 mg/dL Reference 0.6-1.3\nHbAtc: 7.7 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 91.9
+ },
+ {
+  "file": "lab_report_012.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Anmed Singh\n\nPatient ID: M77744470\n\nCollection Date: 01/03/2026\n\nOrdering Provider NPI: 1428971850\n\nClinical Indication (ICD-10): J45.909 Asthma\nGlucose: 220 mg/dL Reference 70-99\nCreatinine: 0.68 mg/dL. Reference 0.6-1.3\nHbA tc: 4.9 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 88.2
+ },
+ {
+  "file": "lab_report_013.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Rosa Singh\n\nPatient ID: M21339077\n\nCollection Date: 10/17/2026\n\nOrdering Provider NPI: 1820673058\n\nClinical Indication (ICD-10): 110 Hypertension\nGlucose: 153 mg/dL Reference 70-99\nCreatinine: 1.9 mg/dL Reference 0.6-1.3\nHbAtc: 7.6 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 92.2
+ },
+ {
+  "file": "lab_report_014.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Rosa Kim\n\nPatient ID: M15877134\n\nCollection Date: 12/17/2026\n\nOrdering Provider NPI: 1149580406\n\nClinical Indication (ICD-10): F41.1 Anxiety disorder\nGlucose: 204 mg/dL. Reference 70-99\n\nCreatinine: 1.96 mg/dL Reference 0.6-1 3\n\nHbAtc: 8.0 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 92.6
+ },
+ {
+  "file": "lab_report_015.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: James Singh\n\nPatient ID: M21420815\n\nCollection Date: 01/02/2026\n\nOrdering Provider NPI: 1404390778\n\nClinical Indication (ICD-10): 110 Hypertension\nGlucose: 185 mg/dL Reference 70-99\nCreatinine: 1.61 mg/dL Reference 0.6-1.3\nHbAtc: 8.4 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 92.0
+ },
+ {
+  "file": "lab_report_016.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Priya Moore\n\nPatient ID: M45405683\n\nCollection Date: 01/15/2026\n\nOrdering Provider NPI: 1098721895\n\nClinical Indication (ICD-10): E11.9 Type 2 diabetes\nGlucose: 238 mg/dL Reference 70-99\nCreatinine: 1.55 mg/dL. Reference 0.6-1.3\nHbAtc: 9.1 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 91.6
+ },
+ {
+  "file": "lab_report_017.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Elena Miller\n\nPatient ID: M19992509\n\nCollection Date: 05/08/2026\n\nOrdering Provider NPI: 1794384899\n\nClinical Indication (ICD-10): F41.1 Anxiety disorder\nGlucose: 236 mg/dL Reference 70-99\n\nCreatinine: 2.36 mg/dL Reference 0.6-1.3\n\nHbAtc: 7.6 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 93.2
+ },
+ {
+  "file": "lab_report_018.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Victor Patel\n\nPatient ID: M74291655\n\nCollection Date: 11/10/2026\n\nOrdering Provider NPI: 1083184731\n\nClinical Indication (ICD-10): E11.9 Type 2 diabetes\nGlucose: 223 mg/dL Reference 70-99\n\nCreatinine: 0.87 mg/dL Reference 0.6-1.3\n\nHbAtc: 6.2 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 92.1
+ },
+ {
+  "file": "lab_report_019.pdf",
+  "ocr_text": "LABORATORY REPORT\n\nPatient: Rosa Kim\n\nPatient iD: M11673589\n\nCollection Date: 08/02/2026\n\nOrdering Provider NPI: 1743228175\n\nClinical Indication (ICD-10): M54.5 Low back pain\nGlucose: 125 mg/dL. Reference 70-99\nCreatinine: 1.82 mg/dL Reference 0.6-1.3\nHbAtc: 6.5 %\n\nSpecimen: Serum. Results verified by lab director.\n",
+  "ocr_conf": 91.8
+ },
+ {
+  "file": "prior_auth_000.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Aetna Plus\n\nMember Name: Kevin Moore\n\nMember ID: M31667923\n\nRequest Date: 09/01/2026\n\nRequesting Provider NPI: 1157413274\n\nDiagnosis (ICD-10): 110 Hypertension\n\nRequested Service (CPT): 97110 Therapeutic exercise\nUrgency: Standard\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 94.3
+ },
+ {
+  "file": "prior_auth_001.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: UnitedCare\n\nMember Name: Rosa Patel\n\nMember ID: M45046288\n\nRequest Date: 09/12/2026\n\nRequesting Provider NPI: 1571866729\n\nDiagnosis (ICD-10): 110 Hypertension\n\nRequested Service (CPT): 72148 MRI lumbar spine\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "prior_auth_002.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\n\nHealth Plan: Humana Gold\n\nMember Name: Priya Garcia\n\nMember ID: M42130069\n\nRequest Date: 07/24/2026\n\nRequesting Provider NPI: 4529120474\n\nDiagnosis (ICD-10): 110 Hypertension\n\nRequested Service (CPT): 80053 Metabolic panel\n\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.2
+ },
+ {
+  "file": "prior_auth_003.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Aetna Plus\n\nMember Name: James Carter\n\nMember ID: M47502921\n\nRequest Date: 08/09/2026\n\nRequesting Provider NPI: 1480207058\n\nDiagnosis (ICD-10): 110 Hypertension\n\nRequested Service (CPT): 97110 Therapeutic exercise\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "prior_auth_004.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Aetna Plus\n\nMember Name: Grace Patel\n\nMember ID: M39589952\n\nRequest Date: 02/08/2026\n\nRequesting Provider NPI: 1219444228\n\nDiagnosis (ICD-10): M54.5 Low back pain\nRequested Service (CPT): 80053 Metabolic panel\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.3
+ },
+ {
+  "file": "prior_auth_005.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Blue Shield Health\n\nMember Name: James Moore\n\nMember ID: M97641229\n\nRequest Date: 06/26/2026\n\nRequesting Provider NPI: 1976865762\n\nDiagnosis (ICD-10): F41.1 Anxiety disorder\nRequested Service (CPT): 99213 Office visit\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.2
+ },
+ {
+  "file": "prior_auth_006.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Blue Shield Health\n\nMember Name: Ahmed Moore\n\nMember ID: M33960779\n\nRequest Date: 07/26/2026\n\nRequesting Provider NPI: 1859877752\n\nDiagnosis (ICD-10): F41.1 Anxiety disorder\nRequested Service (CPT): 72148 MRI lumbar spine\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.1
+ },
+ {
+  "file": "prior_auth_007.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Blue Shield Health\nMember Name: Omar Wilson\nMember ID: M21397668\nRequest Date: 12/06/2026\nRequesting Provider NPI: 1162296831\nDiagnosis (ICD-10): 110 Hypertension\nRequested Service (CPT): 80053 Metabolic panel\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 94.5
+ },
+ {
+  "file": "prior_auth_008.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: UnitedCare\n\nMember Name: David Moore\n\nMember ID: M98217056\n\nRequest Date: 06/05/2026\n\nRequesting Provider NPI: 1022974508\n\nDiagnosis (ICD-10): N18.3 Chronic kidney disease\nRequested Service (CPT): 97110 Therapeutic exercise\nUrgency: Standard\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 94.8
+ },
+ {
+  "file": "prior_auth_009.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Aetna Plus\n\nMember Name: Linda Kim\n\nMember ID: M68224916\n\nRequest Date: 04/27/2026\n\nRequesting Provider NPI: 1228470563\n\nDiagnosis (ICD-10): 110 Hypertension\n\nRequested Service (CPT): 99213 Office visit\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 94.8
+ },
+ {
+  "file": "prior_auth_010.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Aetna Plus\n\nMember Name: Priya Ortiz\n\nMember ID: M44811353\n\nRequest Date: 09/14/2026\n\nRequesting Provider NPI: 1963902334\n\nDiagnosis (ICD-10): 110 Hypertension\n\nRequested Service (CPT): 99213 Office visit\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.3
+ },
+ {
+  "file": "prior_auth_011.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Cigna Select\n\nMember Name: Nina Kim\n\nMember ID: M81380338\n\nRequest Date: 03/17/2026\n\nRequesting Provider NPI: 1833767140\n\nDiagnosis (ICD-10): N18.3 Chronic kidney disease\nRequested Service (CPT): 99213 Office visit\nUrgency: Standard\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.4
+ },
+ {
+  "file": "prior_auth_012.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Humana Gold\n\nMember Name: James Kim\n\nMember ID: M33131984\n\nRequest Date: 03/16/2026\n\nRequesting Provider NPI: 1066309234\n\nDiagnosis (ICD-10): N18.3 Chronic kidney disease\nRequested Service (CPT): 99213 Office visit\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 94.7
+ },
+ {
+  "file": "prior_auth_013.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Blue Shield Health\n\nMember Name: Elena Lopez\n\nMember ID: M85201674\n\nRequest Date: 01/08/2026\n\nRequesting Provider NPI: 1829209046\n\nDiagnosis (ICD-10): 110 Hypertension\n\nRequested Service (CPT): 72148 MRI lumbar spine\nUrgency: Standard\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 94.4
+ },
+ {
+  "file": "prior_auth_014.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Humana Gold\n\nMember Name: Omar Carter\n\nMember !D: M18505221\n\nRequest Date: 08/11/2026\n\nRequesting Provider NPI: 1549929199\n\nDiagnosis (ICD-10): N18.3 Chronic kidney disease\nRequested Service (CPT): 97110 Therapeutic exercise\nUrgency: Standard\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "prior_auth_015.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: UnitedCare\n\nMember Name: Kevin Shah\n\nMember ID: M78203564\n\nRequest Date: 09/26/2026\n\nRequesting Provider NPI: 1750779486\n\nDiagnosis (ICD-10): M54.5 Low back pain\n\nRequested Service (CPT): 97110 Therapeutic exercise\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.3
+ },
+ {
+  "file": "prior_auth_016.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Aetna Plus\n\nMember Name: Ahmed Shah\n\nMember ID: M28405872\n\nRequest Date: 07/04/2026\n\nRequesting Provider NPI: 1077895777\n\nDiagnosis (ICD-10): M54.5 Low back pain\nRequested Service (CPT): 93000 ECG\n\nUrgency: Standard\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "prior_auth_017.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Aetna Plus\n\nMember Name: Nina Patel\n\nMember !D: M38546741\n\nRequest Date: 11/10/2026\n\nRequesting Provider NPI: 1153522529\n\nDiagnosis (ICD-10): E11.9 Type 2 diabetes\nRequested Service (CPT): 80053 Metabolic panel\nUrgency: Expedited\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 93.3
+ },
+ {
+  "file": "prior_auth_018.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: UnitedCare\n\nMember Name: David Shah\n\nMember ID: M39472579\n\nRequest Date: 12/04/2026\n\nRequesting Provider NPI: 1717080188\n\nDiagnosis (ICD-10): M54.5 Low back pain\nRequested Service (CPT): 93000 ECG\n\nUrgency: Standard\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "prior_auth_019.pdf",
+  "ocr_text": "PRIOR AUTHORIZATION REQUEST\nHealth Plan: Aetna Plus\n\nMember Name: Susan Reyes\n\nMember ID: M79203339\n\nRequest Date: 07/11/2026\n\nRequesting Provider NPI: 1342014228\n\nDiagnosis (ICD-10): M54.5 Low back pain\nRequested Service (CPT): 80053 Metabolic panel\nUrgency: Standard\n\nClinical justification attached. Medical necessity review requested.\n",
+  "ocr_conf": 94.9
+ },
+ {
+  "file": "referral_000.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 08/25/2026\n\nRe: Rosa Shah\n\nMember ID: M72531718\n\nReferring Provider NPI: 1334658118\n\nDiagnosis (ICD-10): E11.9 Type 2 diabetes\n\nDear Colleague,\n\nlam referring this patient to Cardiology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 93.5
+ },
+ {
+  "file": "referral_001.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 08/03/2026\n\nRe: Elena Carter\n\nMember ID: M48867961\n\nReferring Provider NPI: 1415375252\n\nDiagnosis (ICD-10): N18.3 Chronic kidney disease\n\nDear Colleague,\n\n| am referring this patient to Endocrinology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 93.4
+ },
+ {
+  "file": "referral_002.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 02/05/2026\n\nRe: Ahmed Patel\n\nMember ID: M88043900\n\nReferring Provider NPI: 1386067715\n\nDiagnosis (ICD-10): F41.1 Anxiety disorder\n\nDear Colleague,\n\ntam referring this patient to Endocrinology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 93.7
+ },
+ {
+  "file": "referral_003.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 04/16/2026\n\nRe: Kevin Lopez\n\nMember 1D: M59014774\n\nReferring Provider NPI: 1170795036\n\nDiagnosis (ICD-10): M54.5 Low back pain\n\nDear Colleague,\n\n1am referring this patient to Cardiology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 93.5
+ },
+ {
+  "file": "referral_004.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 05/24/2026\n\nRe: Elena Shah\n\nMember ID: M64414461\n\nReferring Provider NPI: 1403840901\n\nDiagnosis (ICD-10): 110 Hypertension\n\nDear Colleague,\n\n! am referring this patient to Nephrology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 92.8
+ },
+ {
+  "file": "referral_005.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 06/25/2026\n\nRe: Linda Ortiz\n\nMember ID: M10233724\n\nReferring Provider NPI: 1994713200\n\nDiagnosis (ICD-10): J45.909 Asthma\n\nDear Colleague,\n\n| am referring this patient to Endocrinology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 93.8
+ },
+ {
+  "file": "referral_006.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 06/03/2026\n\nRe: James Davis\n\nMember ID: M43985568\n\nReferring Provider NPI: 1082034622\n\nDiagnosis (ICD-10): M54.5 Low back pain\n\nDear Colleague,\n\n1am referring this patient to Nephrology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 93.4
+ },
+ {
+  "file": "referral_007.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 05/04/2026\n\nRe: Nina Miller\n\nMember ID: M16478434\n\nReferring Provider NPI: 1267710374\n\nDiagnosis (ICD-10): E11.9 Type 2 diabetes\n\nDear Colleague,\n\n| am referring this patient to Nephrology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 93.7
+ },
+ {
+  "file": "referral_008.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 06/26/2026\n\nRe: Nina Ortiz\n\nMember ID: M35481107\n\nReferring Provider NPI: 1980781426\n\nDiagnosis (ICD-10): M54.5 Low back pain\n\nDear Colleague,\n\n! am referring this patient to Behavioral Health for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 92.1
+ },
+ {
+  "file": "referral_009.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 12/14/2026\n\nRe: Ahmed Patel\n\nMember 1D: M16640560\n\nReferring Provider NPI: 1692016625\nDiagnosis (ICD-10): M54.5 Low back pain\nDear Colleague,\n\n1am referring this patient to Nephrology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 92.0
+ },
+ {
+  "file": "referral_010.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 03/06/2026\n\nRe: Elena Nguyen\n\nMember ID: M83834272\n\nReferring Provider NPI: 1302522508\n\nDiagnosis (ICD-10): M54.5 Low back pain\n\nDear Colleague,\n\n| am referring this patient to Nephrology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 92.7
+ },
+ {
+  "file": "referral_011.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 11/08/2026\n\nRe: Kevin Miller\n\nMember ID: M64520484\n\nReferring Provider NPI: 1718200127\n\nDiagnosis (ICD-10): J45.909 Asthma\n\nDear Colleague,\n\n! am referring this patient to Orthopedics for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 91.6
+ },
+ {
+  "file": "referral_012.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 03/03/2026\n\nRe: Linda Brown\n\nMember ID: M96329518\n\nReferring Provider NPI: 1590973051\n\nDiagnosis (ICD-10): 110 Hypertension\n\nDear Colleague,\n\nlam referring this patient to Endocrinology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 94.3
+ },
+ {
+  "file": "referral_013.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 07/05/2026\n\nRe: Omar Ortiz\n\nMember ID: M70392668\n\nReferring Provider NPI: 1097403960\n\nDiagnosis (ICD-10): N18.3 Chronic kidney disease\n\nDear Colleague,\n\n! am referring this patient to Endocrinology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 95.0
+ },
+ {
+  "file": "referral_014.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 04/12/2026\n\nRe: Daniel Patel\n\nMember ID: M52854075\n\nReferring Provider NPI: 1952679003\n\nDiagnosis (ICD-10): J45.909 Asthma\n\nDear Colleague,\n\n| am referring this patient to Cardiology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 92.8
+ },
+ {
+  "file": "referral_015.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 12/17/2026\n\nRe: Nina Wilson\n\nMember ID: M65550512\n\nReferring Provider NPI: 1363142814\n\nDiagnosis (ICD-10): 110 Hypertension\n\nDear Colleague,\n\n| am referring this patient to Cardiology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 92.6
+ },
+ {
+  "file": "referral_016.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 06/05/2026\n\nRe: Elena Miller\n\nMember ID: M87078659\n\nReferring Provider NPI: 1676056741\n\nDiagnosis (ICD-10): F41.1 Anxiety disorder\n\nDear Colleague,\n\n! am referring this patient to Endocrinology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 94.3
+ },
+ {
+  "file": "referral_017.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 07/13/2026\n\nRe: Robert Miller\n\nMember ID: M43346884\n\nReferring Provider NPI: 1335024640\n\nDiagnosis (ICD-10): F41.1 Anxiety disorder\n\nDear Colleague,\n\nam referring this patient to Cardiology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 94.2
+ },
+ {
+  "file": "referral_018.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 12/25/2026\n\nRe: David Nguyen\n\nMember ID: M67069361\n\nReferring Provider NPI: 1000191870\n\nDiagnosis (ICD-10): M54.5 Low back pain\n\nDear Colleague,\n\n' am referring this patient to Cardiology for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 93.1
+ },
+ {
+  "file": "referral_019.pdf",
+  "ocr_text": "REFERRAL LETTER\n\nDate: 04/26/2026\n\nRe: Victor Shah\n\nMember ID: M70257105\n\nReferring Provider NPI: 1163282031\n\nDiagnosis (ICD-10): E11.9 Type 2 diabetes\n\nDear Colleague,\n\n| am referring this patient to Behavioral Health for evaluation and management.\n\nPlease see the attached history and recent results. Thank you for seeing this patient.\n",
+  "ocr_conf": 94.5
+ }
+]
