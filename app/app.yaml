@@ -1,0 +1,7 @@
+# Databricks Apps config: deploy with `databricks apps deploy <app-name> --source-code-path <path>`
+command: ["python", "app/server.py"]
+env:
+  - name: RESULTS_PATH
+    value: "data/results.json"
+  - name: AUDIT_PATH
+    value: "data/audit_log.jsonl"
