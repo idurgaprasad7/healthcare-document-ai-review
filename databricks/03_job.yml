@@ -1,0 +1,12 @@
+# Databricks Asset Bundle job: OCR -> classify/extract, nightly
+resources:
+  jobs:
+    docai_pipeline:
+      name: docai-pipeline
+      schedule: {quartz_cron_expression: "0 0 2 * * ?", timezone_id: "America/New_York"}
+      tasks:
+        - task_key: ingest_ocr
+          notebook_task: {notebook_path: ../databricks/01_ingest_ocr.py}
+        - task_key: classify_extract
+          depends_on: [{task_key: ingest_ocr}]
+          notebook_task: {notebook_path: ../databricks/02_classify_extract.py}
